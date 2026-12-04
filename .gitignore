@@ -1,0 +1,30 @@
+node_modules/
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.db
+*.sqlite
+*.sqlite3
+gfl-import/
+*.zip
+.aistudio/
+
+# Runtime data (LIVE quota usage)
+.data/
+
+# Private operational files
+backups/
+secrets/
+*.dump
+
+test-results-simulation/
+test-results-live/
+test-results-quotation/

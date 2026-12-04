@@ -1,0 +1,1031 @@
+{
+  "version": "gfl-api-simulation-scenarios-v1",
+  "classification": "SIMULATED_ADAPTER_CONTRACT_NOT_DIRECT_DB_IMPORT",
+  "asOf": "2026-11-10T08:00:00+07:00",
+  "dataKind": "TEST",
+  "sourceMode": "MOCK",
+  "disclaimer": "Synthetic invented data, not genuine carrier API responses, carrier booking numbers, market prices or certified provider wire schemas. Adapter normalization and versioned TEST-only importer are required before inserting into PostgreSQL.",
+  "scenarios": [
+    {
+      "scenarioId": "SIM-001",
+      "category": "normal-flow",
+      "customer": {
+        "sourceKey": "SIM-001-C",
+        "name": "Synthetic Trade Partner 01 Ltd",
+        "email": "contact-01@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-001-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNHPH to DEHAM",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 2 x 40HC, VNHPH -> DEHAM.",
+        "extracted": {
+          "originLocode": "VNHPH",
+          "destinationLocode": "DEHAM",
+          "equipment": "40HC",
+          "quantity": "2"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "DEHAM"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-001-S1",
+                "providerReference": "SYN-SIM-001-V1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_SCHEDULES",
+                "polCode": "VNHPH",
+                "podCode": "DEHAM",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-02 10:00",
+                "etaLocal": "2027-01-03 14:00",
+                "transitDays": 32,
+                "vesselName": "EXAMPLE VOYAGER AV",
+                "voyageNumber": "433X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-11-30 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "DEHAM",
+            "equipmentType": "40HC",
+            "quantity": 2
+          },
+          "response": {
+            "offers": [
+              {
+                "sourceKey": "SIM-001-O1",
+                "scheduleSourceKey": "SIM-001-S1",
+                "providerReference": "SYN-RATE-SIM-001-1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_PRICES",
+                "equipmentType": "40HC",
+                "containerQuantity": 2,
+                "unitPrice": 4100,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              }
+            ]
+          }
+        },
+        "monitoringEvents": []
+      },
+      "expectedChecks": [
+        "RFQ -> matched source offer -> issued quote -> linked shipment -> monitoring retains source and revisions"
+      ],
+      "expectedQuoteAllowed": true
+    },
+    {
+      "scenarioId": "SIM-002",
+      "category": "compare-options",
+      "customer": {
+        "sourceKey": "SIM-002-C",
+        "name": "Synthetic Trade Partner 02 Ltd",
+        "email": "contact-02@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-002-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNSGN to USLAX",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 1 x 40HC, VNSGN -> USLAX.",
+        "extracted": {
+          "originLocode": "VNSGN",
+          "destinationLocode": "USLAX",
+          "equipment": "40HC",
+          "quantity": "1"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "USLAX"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-002-S1",
+                "providerReference": "SYN-SIM-002-V1",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_SCHEDULES",
+                "polCode": "VNSGN",
+                "podCode": "USLAX",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-05 10:00",
+                "etaLocal": "2026-12-29 14:00",
+                "transitDays": 24,
+                "vesselName": "EXAMPLE VOYAGER AW",
+                "voyageNumber": "434X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-12-03 17:00"
+              },
+              {
+                "sourceKey": "SIM-002-S2",
+                "providerReference": "SYN-SIM-002-V2",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_SCHEDULES",
+                "polCode": "VNSGN",
+                "podCode": "USLAX",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-07 10:00",
+                "etaLocal": "2027-01-03 14:00",
+                "transitDays": 27,
+                "vesselName": "EXAMPLE VOYAGER AX",
+                "voyageNumber": "435X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-12-05 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "USLAX",
+            "equipmentType": "40HC",
+            "quantity": 1
+          },
+          "response": {
+            "offers": [
+              {
+                "sourceKey": "SIM-002-O1",
+                "scheduleSourceKey": "SIM-002-S1",
+                "providerReference": "SYN-RATE-SIM-002-1",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_PRICES",
+                "equipmentType": "40HC",
+                "containerQuantity": 1,
+                "unitPrice": 3600,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              },
+              {
+                "sourceKey": "SIM-002-O2",
+                "scheduleSourceKey": "SIM-002-S2",
+                "providerReference": "SYN-RATE-SIM-002-2",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_PRICES",
+                "equipmentType": "40HC",
+                "containerQuantity": 1,
+                "unitPrice": 4200,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              }
+            ]
+          }
+        },
+        "monitoringEvents": []
+      },
+      "expectedChecks": [
+        "compare alternatives by ETA, scope and cost; explain source-based tradeoffs"
+      ],
+      "expectedQuoteAllowed": true
+    },
+    {
+      "scenarioId": "SIM-003",
+      "category": "missing-quantity",
+      "customer": {
+        "sourceKey": "SIM-003-C",
+        "name": "Synthetic Trade Partner 03 Ltd",
+        "email": "contact-03@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-003-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNHPH to NLRTM",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for an unknown number of x 20GP, VNHPH -> NLRTM.",
+        "extracted": {
+          "originLocode": "VNHPH",
+          "destinationLocode": "NLRTM",
+          "equipment": "20GP",
+          "quantity": "Not provided"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "NLRTM"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-003-S1",
+                "providerReference": "SYN-SIM-003-V1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_SCHEDULES",
+                "polCode": "VNHPH",
+                "podCode": "NLRTM",
+                "equipmentType": "20GP",
+                "etdLocal": "2026-12-03 10:00",
+                "etaLocal": "2027-01-06 14:00",
+                "transitDays": 34,
+                "vesselName": "EXAMPLE VOYAGER AY",
+                "voyageNumber": "436X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-12-01 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "NLRTM",
+            "equipmentType": "20GP",
+            "quantity": null
+          },
+          "response": {
+            "offers": []
+          }
+        },
+        "monitoringEvents": []
+      },
+      "expectedChecks": [
+        "allow schedule-only search; never request rate or infer container quantity"
+      ],
+      "expectedQuoteAllowed": false
+    },
+    {
+      "scenarioId": "SIM-004",
+      "category": "expired-offer",
+      "customer": {
+        "sourceKey": "SIM-004-C",
+        "name": "Synthetic Trade Partner 04 Ltd",
+        "email": "contact-04@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-004-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNSGN to DEHAM",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 1 x 40HC, VNSGN -> DEHAM.",
+        "extracted": {
+          "originLocode": "VNSGN",
+          "destinationLocode": "DEHAM",
+          "equipment": "40HC",
+          "quantity": "1"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "DEHAM"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-004-S1",
+                "providerReference": "SYN-SIM-004-V1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_SCHEDULES",
+                "polCode": "VNSGN",
+                "podCode": "DEHAM",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-08 10:00",
+                "etaLocal": "2027-01-07 14:00",
+                "transitDays": 30,
+                "vesselName": "EXAMPLE VOYAGER AZ",
+                "voyageNumber": "437X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-12-06 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "DEHAM",
+            "equipmentType": "40HC",
+            "quantity": 1
+          },
+          "response": {
+            "offers": [
+              {
+                "sourceKey": "SIM-004-O1",
+                "scheduleSourceKey": "SIM-004-S1",
+                "providerReference": "SYN-RATE-SIM-004-1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_PRICES",
+                "equipmentType": "40HC",
+                "containerQuantity": 1,
+                "unitPrice": 4600,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-08"
+              }
+            ]
+          }
+        },
+        "monitoringEvents": []
+      },
+      "expectedChecks": [
+        "show expiry; do not issue quotation from expired offer"
+      ],
+      "expectedQuoteAllowed": false
+    },
+    {
+      "scenarioId": "SIM-005",
+      "category": "eta-change",
+      "customer": {
+        "sourceKey": "SIM-005-C",
+        "name": "Synthetic Trade Partner 05 Ltd",
+        "email": "contact-05@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-005-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNSGN to SGSIN",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 2 x 20GP, VNSGN -> SGSIN.",
+        "extracted": {
+          "originLocode": "VNSGN",
+          "destinationLocode": "SGSIN",
+          "equipment": "20GP",
+          "quantity": "2"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "SGSIN"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-005-S1",
+                "providerReference": "SYN-SIM-005-V1",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_SCHEDULES",
+                "polCode": "VNSGN",
+                "podCode": "SGSIN",
+                "equipmentType": "20GP",
+                "etdLocal": "2026-11-23 10:00",
+                "etaLocal": "2026-11-29 14:00",
+                "transitDays": 6,
+                "vesselName": "EXAMPLE VOYAGER BA",
+                "voyageNumber": "438X",
+                "transshipmentCount": 0,
+                "cutoffLocal": "2026-11-21 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "SGSIN",
+            "equipmentType": "20GP",
+            "quantity": 2
+          },
+          "response": {
+            "offers": [
+              {
+                "sourceKey": "SIM-005-O1",
+                "scheduleSourceKey": "SIM-005-S1",
+                "providerReference": "SYN-RATE-SIM-005-1",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_PRICES",
+                "equipmentType": "20GP",
+                "containerQuantity": 2,
+                "unitPrice": 900,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              }
+            ]
+          }
+        },
+        "monitoringEvents": [
+          {
+            "type": "ETA_CHANGED",
+            "oldEtaLocal": "2026-11-29 14:00",
+            "newEtaLocal": "2026-12-02 14:00",
+            "observedAt": "2026-11-12T09:00:00+07:00"
+          }
+        ]
+      },
+      "expectedChecks": [
+        "preserve original ETA and subsequent observation; surface real simulated alert"
+      ],
+      "expectedQuoteAllowed": true
+    },
+    {
+      "scenarioId": "SIM-006",
+      "category": "no-offer",
+      "customer": {
+        "sourceKey": "SIM-006-C",
+        "name": "Synthetic Trade Partner 06 Ltd",
+        "email": "contact-06@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-006-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNDAD to GBFXT",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 1 x 40HC, VNDAD -> GBFXT.",
+        "extracted": {
+          "originLocode": "VNDAD",
+          "destinationLocode": "GBFXT",
+          "equipment": "40HC",
+          "quantity": "1"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNDAD",
+            "podCode": "GBFXT"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-006-S1",
+                "providerReference": "SYN-SIM-006-V1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_SCHEDULES",
+                "polCode": "VNDAD",
+                "podCode": "GBFXT",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-06 10:00",
+                "etaLocal": "2027-01-17 14:00",
+                "transitDays": 42,
+                "vesselName": "EXAMPLE VOYAGER BB",
+                "voyageNumber": "439X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-12-04 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNDAD",
+            "podCode": "GBFXT",
+            "equipmentType": "40HC",
+            "quantity": 1
+          },
+          "response": {
+            "offers": []
+          }
+        },
+        "monitoringEvents": []
+      },
+      "expectedChecks": [
+        "schedule display remains; price unavailable and quotation disallowed"
+      ],
+      "expectedQuoteAllowed": false
+    },
+    {
+      "scenarioId": "SIM-007",
+      "category": "currency-and-scope",
+      "customer": {
+        "sourceKey": "SIM-007-C",
+        "name": "Synthetic Trade Partner 07 Ltd",
+        "email": "contact-07@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-007-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNHPH to AUSYD",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 1 x 40HC, VNHPH -> AUSYD.",
+        "extracted": {
+          "originLocode": "VNHPH",
+          "destinationLocode": "AUSYD",
+          "equipment": "40HC",
+          "quantity": "1"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "AUSYD"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-007-S1",
+                "providerReference": "SYN-SIM-007-V1",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_SCHEDULES",
+                "polCode": "VNHPH",
+                "podCode": "AUSYD",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-01 10:00",
+                "etaLocal": "2026-12-26 14:00",
+                "transitDays": 25,
+                "vesselName": "EXAMPLE VOYAGER BC",
+                "voyageNumber": "440X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-11-29 17:00"
+              },
+              {
+                "sourceKey": "SIM-007-S2",
+                "providerReference": "SYN-SIM-007-V2",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_SCHEDULES",
+                "polCode": "VNHPH",
+                "podCode": "AUSYD",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-03 10:00",
+                "etaLocal": "2026-12-31 14:00",
+                "transitDays": 28,
+                "vesselName": "EXAMPLE VOYAGER BD",
+                "voyageNumber": "441X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-12-01 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "AUSYD",
+            "equipmentType": "40HC",
+            "quantity": 1
+          },
+          "response": {
+            "offers": [
+              {
+                "sourceKey": "SIM-007-O1",
+                "scheduleSourceKey": "SIM-007-S1",
+                "providerReference": "SYN-RATE-SIM-007-1",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_PRICES",
+                "equipmentType": "40HC",
+                "containerQuantity": 1,
+                "unitPrice": 2500,
+                "currency": "EUR",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              },
+              {
+                "sourceKey": "SIM-007-O2",
+                "scheduleSourceKey": "SIM-007-S2",
+                "providerReference": "SYN-RATE-SIM-007-2",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_PRICES",
+                "equipmentType": "40HC",
+                "containerQuantity": 1,
+                "unitPrice": 3100,
+                "currency": "USD",
+                "chargeScope": "OCEAN_ONLY",
+                "validUntil": "2026-11-30"
+              }
+            ]
+          }
+        },
+        "monitoringEvents": []
+      },
+      "expectedChecks": [
+        "EUR and USD or incompatible charge scopes are not directly rank-comparable"
+      ],
+      "expectedQuoteAllowed": false
+    },
+    {
+      "scenarioId": "SIM-008",
+      "category": "missing-vessel",
+      "customer": {
+        "sourceKey": "SIM-008-C",
+        "name": "Synthetic Trade Partner 08 Ltd",
+        "email": "contact-08@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-008-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNSGN to USNYC",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 2 x 40GP, VNSGN -> USNYC.",
+        "extracted": {
+          "originLocode": "VNSGN",
+          "destinationLocode": "USNYC",
+          "equipment": "40GP",
+          "quantity": "2"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "USNYC"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-008-S1",
+                "providerReference": "SYN-SIM-008-V1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_SCHEDULES",
+                "polCode": "VNSGN",
+                "podCode": "USNYC",
+                "equipmentType": "40GP",
+                "etdLocal": "2026-12-04 10:00",
+                "etaLocal": "2027-01-11 14:00",
+                "transitDays": 38,
+                "vesselName": null,
+                "voyageNumber": "442X",
+                "transshipmentCount": 1,
+                "cutoffLocal": null
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "USNYC",
+            "equipmentType": "40GP",
+            "quantity": 2
+          },
+          "response": {
+            "offers": [
+              {
+                "sourceKey": "SIM-008-O1",
+                "scheduleSourceKey": "SIM-008-S1",
+                "providerReference": "SYN-RATE-SIM-008-1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_PRICES",
+                "equipmentType": "40GP",
+                "containerQuantity": 2,
+                "unitPrice": 4900,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              }
+            ]
+          }
+        },
+        "monitoringEvents": []
+      },
+      "expectedChecks": [
+        "mark missing vessel IMO/cutoff unknown; no invented details"
+      ],
+      "expectedQuoteAllowed": false
+    },
+    {
+      "scenarioId": "SIM-009",
+      "category": "duplicate-provider-reference",
+      "customer": {
+        "sourceKey": "SIM-009-C",
+        "name": "Synthetic Trade Partner 09 Ltd",
+        "email": "contact-09@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-009-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNHPH to DEHAM",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 2 x 40HC, VNHPH -> DEHAM.",
+        "extracted": {
+          "originLocode": "VNHPH",
+          "destinationLocode": "DEHAM",
+          "equipment": "40HC",
+          "quantity": "2"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "DEHAM"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-009-S1",
+                "providerReference": "SYN-DUP-SIM-009",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_SCHEDULES",
+                "polCode": "VNHPH",
+                "podCode": "DEHAM",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-07 10:00",
+                "etaLocal": "2027-01-09 14:00",
+                "transitDays": 33,
+                "vesselName": "EXAMPLE VOYAGER BE",
+                "voyageNumber": "443X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-12-05 17:00"
+              },
+              {
+                "sourceKey": "SIM-009-S2",
+                "providerReference": "SYN-DUP-SIM-009",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_SCHEDULES",
+                "polCode": "VNHPH",
+                "podCode": "DEHAM",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-09 10:00",
+                "etaLocal": "2027-01-14 14:00",
+                "transitDays": 36,
+                "vesselName": "EXAMPLE VOYAGER BF",
+                "voyageNumber": "444X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-12-07 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "DEHAM",
+            "equipmentType": "40HC",
+            "quantity": 2
+          },
+          "response": {
+            "offers": [
+              {
+                "sourceKey": "SIM-009-O1",
+                "scheduleSourceKey": "SIM-009-S1",
+                "providerReference": "SYN-RATE-SIM-009-1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_PRICES",
+                "equipmentType": "40HC",
+                "containerQuantity": 2,
+                "unitPrice": 4200,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              },
+              {
+                "sourceKey": "SIM-009-O2",
+                "scheduleSourceKey": "SIM-009-S2",
+                "providerReference": "SYN-RATE-SIM-009-2",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_PRICES",
+                "equipmentType": "40HC",
+                "containerQuantity": 2,
+                "unitPrice": 4800,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              }
+            ]
+          }
+        },
+        "monitoringEvents": []
+      },
+      "expectedChecks": [
+        "avoid deduping distinct evidence using provider reference alone"
+      ],
+      "expectedQuoteAllowed": false
+    },
+    {
+      "scenarioId": "SIM-010",
+      "category": "stale-rfq-revision",
+      "customer": {
+        "sourceKey": "SIM-010-C",
+        "name": "Synthetic Trade Partner 10 Ltd",
+        "email": "contact-10@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-010-R",
+        "version": 2,
+        "subject": "[TEST] Ocean freight VNSGN to NLRTM",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 1 x 40HC, VNSGN -> NLRTM.",
+        "extracted": {
+          "originLocode": "VNSGN",
+          "destinationLocode": "NLRTM",
+          "equipment": "40HC",
+          "quantity": "1"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "NLRTM"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-010-S1",
+                "providerReference": "SYN-SIM-010-V1",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_SCHEDULES",
+                "polCode": "VNSGN",
+                "podCode": "NLRTM",
+                "equipmentType": "40HC",
+                "etdLocal": "2026-12-06 10:00",
+                "etaLocal": "2027-01-06 14:00",
+                "transitDays": 31,
+                "vesselName": "EXAMPLE VOYAGER BG",
+                "voyageNumber": "445X",
+                "transshipmentCount": 1,
+                "cutoffLocal": "2026-12-04 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "NLRTM",
+            "equipmentType": "40HC",
+            "quantity": 1
+          },
+          "response": {
+            "offers": [
+              {
+                "sourceKey": "SIM-010-O1",
+                "scheduleSourceKey": "SIM-010-S1",
+                "providerReference": "SYN-RATE-SIM-010-1",
+                "carrierCode": "MAEU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_MAEU_PRICES",
+                "equipmentType": "40HC",
+                "containerQuantity": 1,
+                "unitPrice": 4400,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              }
+            ]
+          }
+        },
+        "monitoringEvents": []
+      },
+      "expectedChecks": [
+        "reject searches tied to superseded RFQ revision"
+      ],
+      "expectedQuoteAllowed": false
+    },
+    {
+      "scenarioId": "SIM-011",
+      "category": "completed-historical-alert",
+      "customer": {
+        "sourceKey": "SIM-011-C",
+        "name": "Synthetic Trade Partner 11 Ltd",
+        "email": "contact-11@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-011-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNSGN to HKHKG",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 1 x 20GP, VNSGN -> HKHKG.",
+        "extracted": {
+          "originLocode": "VNSGN",
+          "destinationLocode": "HKHKG",
+          "equipment": "20GP",
+          "quantity": "1"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "HKHKG"
+          },
+          "response": {
+            "schedules": [
+              {
+                "sourceKey": "SIM-011-S1",
+                "providerReference": "SYN-SIM-011-V1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_SCHEDULES",
+                "polCode": "VNSGN",
+                "podCode": "HKHKG",
+                "equipmentType": "20GP",
+                "etdLocal": "2026-11-19 10:00",
+                "etaLocal": "2026-11-26 14:00",
+                "transitDays": 7,
+                "vesselName": "EXAMPLE VOYAGER BH",
+                "voyageNumber": "446X",
+                "transshipmentCount": 0,
+                "cutoffLocal": "2026-11-17 17:00"
+              }
+            ]
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNSGN",
+            "podCode": "HKHKG",
+            "equipmentType": "20GP",
+            "quantity": 1
+          },
+          "response": {
+            "offers": [
+              {
+                "sourceKey": "SIM-011-O1",
+                "scheduleSourceKey": "SIM-011-S1",
+                "providerReference": "SYN-RATE-SIM-011-1",
+                "carrierCode": "HLCU",
+                "sourceMode": "MOCK",
+                "sourceProvider": "SIMULATED_HLCU_PRICES",
+                "equipmentType": "20GP",
+                "containerQuantity": 1,
+                "unitPrice": 700,
+                "currency": "USD",
+                "chargeScope": "OCEAN_PLUS_MANDATORY_ORIGIN",
+                "validUntil": "2026-11-30"
+              }
+            ]
+          }
+        },
+        "monitoringEvents": [
+          {
+            "type": "HISTORICAL_ALERT",
+            "state": "RESOLVED",
+            "observedAt": "2026-11-09T15:00:00+07:00"
+          }
+        ]
+      },
+      "expectedChecks": [
+        "keep old alert as history; no active-monitor claim"
+      ],
+      "expectedQuoteAllowed": false
+    },
+    {
+      "scenarioId": "SIM-012",
+      "category": "provider-http-failure",
+      "customer": {
+        "sourceKey": "SIM-012-C",
+        "name": "Synthetic Trade Partner 12 Ltd",
+        "email": "contact-12@example.test"
+      },
+      "rfq": {
+        "sourceKey": "SIM-012-R",
+        "version": 1,
+        "subject": "[TEST] Ocean freight VNHPH to SGSIN",
+        "originalText": "SYNTHETIC TEST REQUEST: Please advise schedules and any valid quotes for 1 x 40HC, VNHPH -> SGSIN.",
+        "extracted": {
+          "originLocode": "VNHPH",
+          "destinationLocode": "SGSIN",
+          "equipment": "40HC",
+          "quantity": "1"
+        }
+      },
+      "adapterEnvelope": {
+        "carrierSchedules": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "SGSIN"
+          },
+          "response": {
+            "schedules": []
+          }
+        },
+        "carrierPrices": {
+          "request": {
+            "polCode": "VNHPH",
+            "podCode": "SGSIN",
+            "equipmentType": "40HC",
+            "quantity": 1
+          },
+          "response": {
+            "offers": []
+          }
+        },
+        "monitoringEvents": [
+          {
+            "type": "PROVIDER_ERROR",
+            "status": 503,
+            "observedAt": "2026-11-10T08:00:00+07:00"
+          }
+        ]
+      },
+      "expectedChecks": [
+        "surface error and no fallback to fabricated schedules/rates"
+      ],
+      "expectedQuoteAllowed": false
+    }
+  ]
+}

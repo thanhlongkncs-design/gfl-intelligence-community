@@ -1,0 +1,21 @@
+{
+  "_note": "Synthetic Community Edition fixture.",
+  "prices": {
+    "status": 200,
+    "specStatus": 201,
+    "locationHeader": null,
+    "expiresHeader": null,
+    "x-ratelimit-limit": "name=rate-limit-1,1;name=rate-limit-2,10;name=rate-limit-3,40;",
+    "x-ratelimit-remaining": "name=rate-limit-1,0;name=rate-limit-2,9;name=rate-limit-3,39;"
+  },
+  "schedules": {
+    "status": 200,
+    "x-ratelimit-limit": "name=rate-limit-2,1;name=rate-limit-1,50;",
+    "x-ratelimit-remaining": "name=rate-limit-2,0;name=rate-limit-1,49;"
+  },
+  "trackTrace": {
+    "status": 200,
+    "x-ratelimit": "not returned",
+    "cache-control": "no-cache,no-store,max-age=0,must-revalidate"
+  }
+}

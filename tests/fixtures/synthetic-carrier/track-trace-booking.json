@@ -1,0 +1,580 @@
+[
+  {
+    "eventID": "00000000-0ce0-4000-8000-000000000007",
+    "eventType": "EQUIPMENT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "ISOEquipmentCode": "45GP",
+    "emptyIndicatorCode": "EMPTY",
+    "equipmentReference": "EXREF000013",
+    "eventDateTime": "2026-11-02T20:50:00+07:00",
+    "eventClassifierCode": "ACT",
+    "eventCreatedDateTime": "2026-11-02T14:18:41Z",
+    "equipmentEventTypeCode": "GTOT",
+    "eventLocation": {
+      "UNLocationCode": "VNHPH",
+      "locationName": "HAIPHONG",
+      "address": {
+        "name": "SYNTHETIC FACILITY 1"
+      }
+    },
+    "transportCall": {
+      "UNLocationCode": "VNHPH",
+      "facilityCode": "PBGL",
+      "facilityCodeListProvider": "BIC",
+      "facilityTypeCode": "DEPO",
+      "location": {
+        "UNLocationCode": "VNHPH",
+        "locationName": "HAIPHONG",
+        "address": {
+          "name": "SYNTHETIC FACILITY 1"
+        }
+      },
+      "modeOfTransport": "TRUCK",
+      "transportCallID": "00000000-0ce0-4000-8000-000000000008",
+      "transportCallSequenceNumber": 0
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-000000000009",
+    "eventType": "EQUIPMENT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "ISOEquipmentCode": "45GP",
+    "emptyIndicatorCode": "LADEN",
+    "equipmentReference": "EXREF000013",
+    "eventDateTime": "2026-11-05T22:20:00+07:00",
+    "eventClassifierCode": "ACT",
+    "eventCreatedDateTime": "2026-11-05T15:49:14Z",
+    "equipmentEventTypeCode": "GTIN",
+    "eventLocation": {
+      "UNLocationCode": "VNHPH",
+      "locationName": "HAIPHONG",
+      "address": {
+        "name": "SYNTHETIC FACILITY 2"
+      }
+    },
+    "transportCall": {
+      "UNLocationCode": "VNHPH",
+      "facilityCode": "HHIT",
+      "facilityCodeListProvider": "SMDG",
+      "facilityTypeCode": "POTE",
+      "location": {
+        "UNLocationCode": "VNHPH",
+        "locationName": "HAIPHONG",
+        "address": {
+          "name": "SYNTHETIC FACILITY 2"
+        }
+      },
+      "modeOfTransport": "TRUCK",
+      "transportCallID": "00000000-0ce0-4000-8000-00000000000a",
+      "transportCallSequenceNumber": 1
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-00000000000b",
+    "eventType": "EQUIPMENT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "ISOEquipmentCode": "45GP",
+    "emptyIndicatorCode": "LADEN",
+    "equipmentReference": "EXREF000013",
+    "eventDateTime": "2026-11-10T07:38:00+07:00",
+    "eventClassifierCode": "ACT",
+    "eventCreatedDateTime": "2026-11-10T01:01:41Z",
+    "equipmentEventTypeCode": "LOAD",
+    "eventLocation": {
+      "UNLocationCode": "VNHPH",
+      "locationName": "HAIPHONG",
+      "address": {
+        "name": "SYNTHETIC FACILITY 2"
+      }
+    },
+    "transportCall": {
+      "UNLocationCode": "VNHPH",
+      "exportVoyageNumber": "421X",
+      "facilityCode": "HHIT",
+      "facilityCodeListProvider": "SMDG",
+      "facilityTypeCode": "POTE",
+      "location": {
+        "UNLocationCode": "VNHPH",
+        "locationName": "HAIPHONG",
+        "address": {
+          "name": "SYNTHETIC FACILITY 2"
+        }
+      },
+      "modeOfTransport": "VESSEL",
+      "transportCallID": "00000000-0ce0-4000-8000-00000000000c",
+      "transportCallSequenceNumber": 1,
+      "vessel": {
+        "vesselName": "EXAMPLE VOYAGER AQ",
+        "vesselIMONumber": "9801006"
+      }
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-00000000000d",
+    "eventType": "TRANSPORT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "eventCreatedDateTime": "2026-11-10T08:25:14Z",
+    "eventDateTime": "2026-11-10T12:37:00+07:00",
+    "eventClassifierCode": "ACT",
+    "transportEventTypeCode": "DEPA",
+    "transportCall": {
+      "UNLocationCode": "VNHPH",
+      "exportVoyageNumber": "421X",
+      "facilityCode": "HHIT",
+      "facilityCodeListProvider": "SMDG",
+      "facilityTypeCode": "POTE",
+      "location": {
+        "UNLocationCode": "VNHPH",
+        "locationName": "HAIPHONG",
+        "address": {
+          "name": "SYNTHETIC FACILITY 2"
+        }
+      },
+      "modeOfTransport": "VESSEL",
+      "transportCallID": "00000000-0ce0-4000-8000-00000000000e",
+      "transportCallSequenceNumber": 1,
+      "vessel": {
+        "vesselName": "EXAMPLE VOYAGER AQ",
+        "vesselIMONumber": "9801006"
+      }
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-00000000000f",
+    "eventType": "TRANSPORT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "eventCreatedDateTime": "2026-11-11T13:42:29Z",
+    "eventDateTime": "2026-11-14T13:00:00+08:00",
+    "eventClassifierCode": "PLN",
+    "transportEventTypeCode": "ARRI",
+    "transportCall": {
+      "UNLocationCode": "MYTPP",
+      "facilityCode": "PTP",
+      "facilityCodeListProvider": "SMDG",
+      "facilityTypeCode": "POTE",
+      "importVoyageNumber": "421X",
+      "location": {
+        "UNLocationCode": "MYTPP",
+        "locationName": "TANJUNG PELEPAS",
+        "address": {
+          "name": "SYNTHETIC FACILITY 3"
+        }
+      },
+      "modeOfTransport": "VESSEL",
+      "transportCallID": "00000000-0ce0-4000-8000-000000000010",
+      "transportCallSequenceNumber": 2,
+      "vessel": {
+        "vesselName": "EXAMPLE VOYAGER AQ",
+        "vesselIMONumber": "9801006"
+      }
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-000000000011",
+    "eventType": "EQUIPMENT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "ISOEquipmentCode": "45GP",
+    "emptyIndicatorCode": "LADEN",
+    "equipmentReference": "EXREF000013",
+    "eventDateTime": "2026-11-14T19:00:00+08:00",
+    "eventClassifierCode": "PLN",
+    "eventCreatedDateTime": "2026-11-11T13:42:29Z",
+    "equipmentEventTypeCode": "DISC",
+    "eventLocation": {
+      "UNLocationCode": "MYTPP",
+      "locationName": "TANJUNG PELEPAS",
+      "address": {
+        "name": "SYNTHETIC FACILITY 3"
+      }
+    },
+    "transportCall": {
+      "UNLocationCode": "MYTPP",
+      "facilityCode": "PTP",
+      "facilityCodeListProvider": "SMDG",
+      "facilityTypeCode": "POTE",
+      "importVoyageNumber": "421X",
+      "location": {
+        "UNLocationCode": "MYTPP",
+        "locationName": "TANJUNG PELEPAS",
+        "address": {
+          "name": "SYNTHETIC FACILITY 3"
+        }
+      },
+      "modeOfTransport": "VESSEL",
+      "transportCallID": "00000000-0ce0-4000-8000-000000000012",
+      "transportCallSequenceNumber": 2,
+      "vessel": {
+        "vesselName": "EXAMPLE VOYAGER AQ",
+        "vesselIMONumber": "9801006"
+      }
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-000000000013",
+    "eventType": "EQUIPMENT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "ISOEquipmentCode": "45GP",
+    "emptyIndicatorCode": "LADEN",
+    "equipmentReference": "EXREF000013",
+    "eventDateTime": "2026-11-23T11:00:00+08:00",
+    "eventClassifierCode": "PLN",
+    "eventCreatedDateTime": "2026-11-11T10:17:09Z",
+    "equipmentEventTypeCode": "LOAD",
+    "eventLocation": {
+      "UNLocationCode": "MYTPP",
+      "locationName": "TANJUNG PELEPAS",
+      "address": {
+        "name": "SYNTHETIC FACILITY 3"
+      }
+    },
+    "transportCall": {
+      "UNLocationCode": "MYTPP",
+      "exportVoyageNumber": "417X",
+      "facilityCode": "PTP",
+      "facilityCodeListProvider": "SMDG",
+      "facilityTypeCode": "POTE",
+      "location": {
+        "UNLocationCode": "MYTPP",
+        "locationName": "TANJUNG PELEPAS",
+        "address": {
+          "name": "SYNTHETIC FACILITY 3"
+        }
+      },
+      "modeOfTransport": "VESSEL",
+      "transportCallID": "00000000-0ce0-4000-8000-000000000014",
+      "transportCallSequenceNumber": 2,
+      "vessel": {
+        "vesselName": "EXAMPLE VOYAGER AM",
+        "vesselIMONumber": "9801007"
+      }
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-000000000015",
+    "eventType": "TRANSPORT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "eventCreatedDateTime": "2026-11-11T10:17:09Z",
+    "eventDateTime": "2026-11-23T17:00:00+08:00",
+    "eventClassifierCode": "PLN",
+    "transportEventTypeCode": "DEPA",
+    "transportCall": {
+      "UNLocationCode": "MYTPP",
+      "exportVoyageNumber": "417X",
+      "facilityCode": "PTP",
+      "facilityCodeListProvider": "SMDG",
+      "facilityTypeCode": "POTE",
+      "location": {
+        "UNLocationCode": "MYTPP",
+        "locationName": "TANJUNG PELEPAS",
+        "address": {
+          "name": "SYNTHETIC FACILITY 3"
+        }
+      },
+      "modeOfTransport": "VESSEL",
+      "transportCallID": "00000000-0ce0-4000-8000-000000000016",
+      "transportCallSequenceNumber": 2,
+      "vessel": {
+        "vesselName": "EXAMPLE VOYAGER AM",
+        "vesselIMONumber": "9801007"
+      }
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-000000000017",
+    "eventType": "TRANSPORT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "eventCreatedDateTime": "2026-11-09T14:15:43Z",
+    "eventDateTime": "2026-12-06T00:30:00+03:00",
+    "eventClassifierCode": "PLN",
+    "transportEventTypeCode": "ARRI",
+    "transportCall": {
+      "UNLocationCode": "SAJED",
+      "facilityCode": "OGTO",
+      "facilityCodeListProvider": "BIC",
+      "facilityTypeCode": "POTE",
+      "importVoyageNumber": "417X",
+      "location": {
+        "UNLocationCode": "SAJED",
+        "locationName": "JEDDAH",
+        "address": {
+          "name": "SYNTHETIC FACILITY 4"
+        }
+      },
+      "modeOfTransport": "VESSEL",
+      "transportCallID": "00000000-0ce0-4000-8000-000000000018",
+      "transportCallSequenceNumber": 3,
+      "vessel": {
+        "vesselName": "EXAMPLE VOYAGER AM",
+        "vesselIMONumber": "9801007"
+      }
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-000000000019",
+    "eventType": "EQUIPMENT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "ISOEquipmentCode": "45GP",
+    "emptyIndicatorCode": "LADEN",
+    "equipmentReference": "EXREF000013",
+    "eventDateTime": "2026-12-06T06:30:00+03:00",
+    "eventClassifierCode": "PLN",
+    "eventCreatedDateTime": "2026-11-09T14:15:43Z",
+    "equipmentEventTypeCode": "DISC",
+    "eventLocation": {
+      "UNLocationCode": "SAJED",
+      "locationName": "JEDDAH",
+      "address": {
+        "name": "SYNTHETIC FACILITY 4"
+      }
+    },
+    "transportCall": {
+      "UNLocationCode": "SAJED",
+      "facilityCode": "OGTO",
+      "facilityCodeListProvider": "BIC",
+      "facilityTypeCode": "POTE",
+      "importVoyageNumber": "417X",
+      "location": {
+        "UNLocationCode": "SAJED",
+        "locationName": "JEDDAH",
+        "address": {
+          "name": "SYNTHETIC FACILITY 4"
+        }
+      },
+      "modeOfTransport": "VESSEL",
+      "transportCallID": "00000000-0ce0-4000-8000-00000000001a",
+      "transportCallSequenceNumber": 3,
+      "vessel": {
+        "vesselName": "EXAMPLE VOYAGER AM",
+        "vesselIMONumber": "9801007"
+      }
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-00000000001b",
+    "eventType": "EQUIPMENT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "ISOEquipmentCode": "45GP",
+    "emptyIndicatorCode": "LADEN",
+    "equipmentReference": "EXREF000013",
+    "eventDateTime": "2026-12-06T06:30:00+03:00",
+    "eventClassifierCode": "PLN",
+    "eventCreatedDateTime": "2026-11-09T14:15:43Z",
+    "equipmentEventTypeCode": "GTOT",
+    "eventLocation": {
+      "UNLocationCode": "SAJED",
+      "locationName": "JEDDAH",
+      "address": {
+        "name": "SYNTHETIC FACILITY 4"
+      }
+    },
+    "transportCall": {
+      "UNLocationCode": "SAJED",
+      "facilityCode": "OGTO",
+      "facilityCodeListProvider": "BIC",
+      "facilityTypeCode": "POTE",
+      "location": {
+        "UNLocationCode": "SAJED",
+        "locationName": "JEDDAH",
+        "address": {
+          "name": "SYNTHETIC FACILITY 4"
+        }
+      },
+      "modeOfTransport": "TRUCK",
+      "transportCallID": "00000000-0ce0-4000-8000-00000000001c",
+      "transportCallSequenceNumber": 3
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-00000000001d",
+    "eventType": "EQUIPMENT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      }
+    ],
+    "ISOEquipmentCode": "45GP",
+    "emptyIndicatorCode": "EMPTY",
+    "equipmentReference": "EXREF000013",
+    "eventDateTime": "2026-12-24T00:00:00+03:00",
+    "eventClassifierCode": "PLN",
+    "eventCreatedDateTime": "2026-11-10T01:01:45Z",
+    "equipmentEventTypeCode": "GTIN",
+    "eventLocation": {
+      "UNLocationCode": "SAJED",
+      "locationName": "JEDDAH",
+      "address": {
+        "name": "SYNTHETIC FACILITY 4"
+      }
+    },
+    "transportCall": {
+      "UNLocationCode": "SAJED",
+      "facilityCode": "OGTO",
+      "facilityCodeListProvider": "BIC",
+      "facilityTypeCode": "DEPO",
+      "location": {
+        "UNLocationCode": "SAJED",
+        "locationName": "JEDDAH",
+        "address": {
+          "name": "SYNTHETIC FACILITY 4"
+        }
+      },
+      "modeOfTransport": "TRUCK",
+      "transportCallID": "00000000-0ce0-4000-8000-00000000001e",
+      "transportCallSequenceNumber": 9
+    },
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  },
+  {
+    "eventID": "00000000-0ce0-4000-8000-00000000001f",
+    "documentID": "EXREF000011",
+    "eventType": "SHIPMENT",
+    "eventDateTime": "2026-11-10T10:11:36Z",
+    "eventClassifierCode": "ACT",
+    "documentReferences": [
+      {
+        "documentReferenceType": "BKG",
+        "documentReferenceValue": "97000003"
+      },
+      {
+        "documentReferenceType": "EQ",
+        "documentReferenceValue": "EXREF000013"
+      }
+    ],
+    "shipmentEventTypeCode": "ISSU",
+    "documentTypeCode": "TRD",
+    "eventCreatedDateTime": "2026-11-10T10:11:42Z",
+    "references": [
+      {
+        "referenceType": "CR",
+        "referenceValue": "EXREF000012"
+      }
+    ]
+  }
+]

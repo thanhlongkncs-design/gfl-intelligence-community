@@ -1,0 +1,571 @@
+[
+  {
+    "placeOfReceipt": {
+      "facilityTypeCode": "POTE",
+      "location": {
+        "locationName": "HAIPHONG",
+        "address": {
+          "street": "Example quay 7",
+          "city": "HAI PHONG",
+          "countryCode": "VN",
+          "postCode": "Example quay 3"
+        },
+        "UNLocationCode": "VNHPH",
+        "facility": {
+          "facilityCode": "HHIT",
+          "facilityCodeListProvider": "SMDG"
+        }
+      },
+      "dateTime": "2026-11-21T18:00:00+07:00"
+    },
+    "placeOfDelivery": {
+      "facilityTypeCode": "POTE",
+      "location": {
+        "locationName": "JEDDAH",
+        "address": {
+          "street": "Example quay 9",
+          "city": "JEDDAH",
+          "countryCode": "SA",
+          "postCode": "Example quay 4"
+        },
+        "UNLocationCode": "SAJED"
+      },
+      "dateTime": "2026-12-13T05:00:00+03:00"
+    },
+    "legs": [
+      {
+        "departure": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "HAIPHONG",
+            "address": {
+              "street": "Example quay 7",
+              "city": "HAI PHONG",
+              "countryCode": "VN",
+              "postCode": "Example quay 3"
+            },
+            "UNLocationCode": "VNHPH",
+            "facility": {
+              "facilityCode": "HHIT",
+              "facilityCodeListProvider": "SMDG"
+            }
+          },
+          "dateTime": "2026-11-21T18:00:00+07:00"
+        },
+        "arrival": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": {
+              "street": "Example quay 8",
+              "city": "GELANG PATAH",
+              "countryCode": "MY",
+              "postCode": "Example quay 6"
+            },
+            "UNLocationCode": "MYTPP",
+            "facility": {
+              "facilityCode": "PTP",
+              "facilityCodeListProvider": "SMDG"
+            }
+          },
+          "dateTime": "2026-11-25T11:30:00+08:00"
+        },
+        "sequenceNumber": 1,
+        "transport": {
+          "modeOfTransport": "VESSEL",
+          "transportCallReference": "87990060",
+          "servicePartners": [
+            {
+              "carrierCode": "HLC",
+              "carrierCodeListProvider": "SMDG",
+              "carrierServiceName": "Example service 10",
+              "carrierServiceCode": "VS1",
+              "carrierImportVoyageNumber": "426X",
+              "carrierExportVoyageNumber": "426X"
+            }
+          ],
+          "universalServiceReference": "CE-00088",
+          "vessel": {
+            "vesselIMONumber": "9801006",
+            "name": "EXAMPLE VOYAGER AQ",
+            "flag": "LR",
+            "callSign": "ZZX004",
+            "operatorCarrierCode": "MSK",
+            "operatorCarrierCodeListProvider": "SMDG"
+          }
+        }
+      },
+      {
+        "departure": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": {
+              "street": "Example quay 8",
+              "city": "GELANG PATAH",
+              "countryCode": "MY",
+              "postCode": "Example quay 6"
+            },
+            "UNLocationCode": "MYTPP",
+            "facility": {
+              "facilityCode": "PTP",
+              "facilityCodeListProvider": "SMDG"
+            }
+          },
+          "dateTime": "2026-11-28T03:28:00+08:00"
+        },
+        "arrival": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "JEDDAH",
+            "address": {
+              "street": "Example quay 9",
+              "city": "JEDDAH",
+              "countryCode": "SA",
+              "postCode": "Example quay 4"
+            },
+            "UNLocationCode": "SAJED"
+          },
+          "dateTime": "2026-12-13T05:00:00+03:00"
+        },
+        "sequenceNumber": 2,
+        "transport": {
+          "modeOfTransport": "VESSEL",
+          "transportCallReference": "87990067",
+          "servicePartners": [
+            {
+              "carrierCode": "HLC",
+              "carrierCodeListProvider": "SMDG",
+              "carrierServiceName": "Example service 02",
+              "carrierServiceCode": "SE4",
+              "carrierImportVoyageNumber": "420X",
+              "carrierExportVoyageNumber": "420X"
+            }
+          ],
+          "vessel": {
+            "vesselIMONumber": "9801023",
+            "name": "EXAMPLE VOYAGER AL",
+            "flag": "SG",
+            "callSign": "ZZX001",
+            "operatorCarrierCode": "MSK",
+            "operatorCarrierCodeListProvider": "SMDG"
+          }
+        }
+      }
+    ],
+    "receiptTypeAtOrigin": "CY",
+    "deliveryTypeAtDestination": "CY",
+    "cutOffTimes": [
+      {
+        "cutOffDateTimeCode": "FCO",
+        "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "DGC",
+        "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "OBC",
+        "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "RCO",
+        "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "TCO",
+        "cutOffDateTime": "2026-11-20T14:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "VCO",
+        "cutOffDateTime": "2026-11-20T02:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "DCO",
+        "cutOffDateTime": "2026-11-18T15:00:00+07:00"
+      }
+    ],
+    "solutionNumber": 1,
+    "transitTime": 22
+  },
+  {
+    "placeOfReceipt": {
+      "facilityTypeCode": "POTE",
+      "location": {
+        "locationName": "HAIPHONG",
+        "address": {
+          "street": "Example quay 7",
+          "city": "HAI PHONG",
+          "countryCode": "VN",
+          "postCode": "Example quay 3"
+        },
+        "UNLocationCode": "VNHPH",
+        "facility": {
+          "facilityCode": "HHIT",
+          "facilityCodeListProvider": "SMDG"
+        }
+      },
+      "dateTime": "2026-11-21T03:00:00+07:00"
+    },
+    "placeOfDelivery": {
+      "facilityTypeCode": "POTE",
+      "location": {
+        "locationName": "JEDDAH",
+        "address": {
+          "street": "Example quay 9",
+          "city": "JEDDAH",
+          "countryCode": "SA",
+          "postCode": "Example quay 4"
+        },
+        "UNLocationCode": "SAJED"
+      },
+      "dateTime": "2026-11-29T05:00:00+03:00"
+    },
+    "legs": [
+      {
+        "departure": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "HAIPHONG",
+            "address": {
+              "street": "Example quay 7",
+              "city": "HAI PHONG",
+              "countryCode": "VN",
+              "postCode": "Example quay 3"
+            },
+            "UNLocationCode": "VNHPH",
+            "facility": {
+              "facilityCode": "HHIT",
+              "facilityCodeListProvider": "SMDG"
+            }
+          },
+          "dateTime": "2026-11-21T03:00:00+07:00"
+        },
+        "arrival": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": {
+              "street": "Example quay 8",
+              "city": "GELANG PATAH",
+              "countryCode": "MY",
+              "postCode": "Example quay 6"
+            },
+            "UNLocationCode": "MYTPP",
+            "facility": {
+              "facilityCode": "PTP",
+              "facilityCodeListProvider": "SMDG"
+            }
+          },
+          "dateTime": "2026-11-24T22:30:00+08:00"
+        },
+        "sequenceNumber": 1,
+        "transport": {
+          "modeOfTransport": "VESSEL",
+          "transportCallReference": "87990065",
+          "servicePartners": [
+            {
+              "carrierCode": "HLC",
+              "carrierCodeListProvider": "SMDG",
+              "carrierServiceName": "Example service 10",
+              "carrierServiceCode": "VS1",
+              "carrierImportVoyageNumber": "424X",
+              "carrierExportVoyageNumber": "424X"
+            }
+          ],
+          "universalServiceReference": "CE-00088",
+          "vessel": {
+            "vesselIMONumber": "9801002",
+            "name": "EXAMPLE VOYAGER AS",
+            "flag": "LR",
+            "callSign": "ZZX002",
+            "operatorCarrierCode": "MSK",
+            "operatorCarrierCodeListProvider": "SMDG"
+          }
+        }
+      },
+      {
+        "departure": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": {
+              "street": "Example quay 8",
+              "city": "GELANG PATAH",
+              "countryCode": "MY",
+              "postCode": "Example quay 6"
+            },
+            "UNLocationCode": "MYTPP",
+            "facility": {
+              "facilityCode": "PTP",
+              "facilityCodeListProvider": "SMDG"
+            }
+          },
+          "dateTime": "2026-11-26T15:00:00+08:00"
+        },
+        "arrival": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "JEDDAH",
+            "address": {
+              "street": "Example quay 9",
+              "city": "JEDDAH",
+              "countryCode": "SA",
+              "postCode": "Example quay 4"
+            },
+            "UNLocationCode": "SAJED"
+          },
+          "dateTime": "2026-11-29T05:00:00+03:00"
+        },
+        "sequenceNumber": 2,
+        "transport": {
+          "modeOfTransport": "VESSEL",
+          "transportCallReference": "87990052",
+          "servicePartners": [
+            {
+              "carrierCode": "HLC",
+              "carrierCodeListProvider": "SMDG",
+              "carrierServiceName": "Example service 01",
+              "carrierServiceCode": "SE3",
+              "carrierImportVoyageNumber": "422X",
+              "carrierExportVoyageNumber": "422X"
+            }
+          ],
+          "universalServiceReference": "CE-00087",
+          "vessel": {
+            "vesselIMONumber": "9801012",
+            "name": "EXAMPLE VOYAGER AP",
+            "flag": "DK",
+            "callSign": "ZZX007",
+            "operatorCarrierCode": "MSK",
+            "operatorCarrierCodeListProvider": "SMDG"
+          }
+        }
+      }
+    ],
+    "receiptTypeAtOrigin": "CY",
+    "deliveryTypeAtDestination": "CY",
+    "cutOffTimes": [
+      {
+        "cutOffDateTimeCode": "FCO",
+        "cutOffDateTime": "2026-11-19T17:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "DGC",
+        "cutOffDateTime": "2026-11-19T17:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "OBC",
+        "cutOffDateTime": "2026-11-19T17:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "RCO",
+        "cutOffDateTime": "2026-11-19T17:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "TCO",
+        "cutOffDateTime": "2026-11-19T23:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "VCO",
+        "cutOffDateTime": "2026-11-19T11:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "DCO",
+        "cutOffDateTime": "2026-11-18T11:00:00+07:00"
+      }
+    ],
+    "solutionNumber": 2,
+    "transitTime": 8
+  },
+  {
+    "placeOfReceipt": {
+      "facilityTypeCode": "POTE",
+      "location": {
+        "locationName": "HAIPHONG",
+        "address": {
+          "street": "Example quay 7",
+          "city": "HAI PHONG",
+          "countryCode": "VN",
+          "postCode": "Example quay 3"
+        },
+        "UNLocationCode": "VNHPH",
+        "facility": {
+          "facilityCode": "HHIT",
+          "facilityCodeListProvider": "SMDG"
+        }
+      },
+      "dateTime": "2026-11-21T18:00:00+07:00"
+    },
+    "placeOfDelivery": {
+      "facilityTypeCode": "POTE",
+      "location": {
+        "locationName": "JEDDAH",
+        "address": {
+          "street": "Example quay 9",
+          "city": "JEDDAH",
+          "countryCode": "SA",
+          "postCode": "Example quay 4"
+        },
+        "UNLocationCode": "SAJED"
+      },
+      "dateTime": "2026-12-06T05:00:00+03:00"
+    },
+    "legs": [
+      {
+        "departure": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "HAIPHONG",
+            "address": {
+              "street": "Example quay 7",
+              "city": "HAI PHONG",
+              "countryCode": "VN",
+              "postCode": "Example quay 3"
+            },
+            "UNLocationCode": "VNHPH",
+            "facility": {
+              "facilityCode": "HHIT",
+              "facilityCodeListProvider": "SMDG"
+            }
+          },
+          "dateTime": "2026-11-21T18:00:00+07:00"
+        },
+        "arrival": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": {
+              "street": "Example quay 8",
+              "city": "GELANG PATAH",
+              "countryCode": "MY",
+              "postCode": "Example quay 6"
+            },
+            "UNLocationCode": "MYTPP",
+            "facility": {
+              "facilityCode": "PTP",
+              "facilityCodeListProvider": "SMDG"
+            }
+          },
+          "dateTime": "2026-11-25T11:30:00+08:00"
+        },
+        "sequenceNumber": 1,
+        "transport": {
+          "modeOfTransport": "VESSEL",
+          "transportCallReference": "87990060",
+          "servicePartners": [
+            {
+              "carrierCode": "HLC",
+              "carrierCodeListProvider": "SMDG",
+              "carrierServiceName": "Example service 10",
+              "carrierServiceCode": "VS1",
+              "carrierImportVoyageNumber": "426X",
+              "carrierExportVoyageNumber": "426X"
+            }
+          ],
+          "universalServiceReference": "CE-00088",
+          "vessel": {
+            "vesselIMONumber": "9801006",
+            "name": "EXAMPLE VOYAGER AQ",
+            "flag": "LR",
+            "callSign": "ZZX004",
+            "operatorCarrierCode": "MSK",
+            "operatorCarrierCodeListProvider": "SMDG"
+          }
+        }
+      },
+      {
+        "departure": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": {
+              "street": "Example quay 8",
+              "city": "GELANG PATAH",
+              "countryCode": "MY",
+              "postCode": "Example quay 6"
+            },
+            "UNLocationCode": "MYTPP",
+            "facility": {
+              "facilityCode": "PTP",
+              "facilityCodeListProvider": "SMDG"
+            }
+          },
+          "dateTime": "2026-11-28T07:00:00+08:00"
+        },
+        "arrival": {
+          "facilityTypeCode": "POTE",
+          "location": {
+            "locationName": "JEDDAH",
+            "address": {
+              "street": "Example quay 9",
+              "city": "JEDDAH",
+              "countryCode": "SA",
+              "postCode": "Example quay 4"
+            },
+            "UNLocationCode": "SAJED"
+          },
+          "dateTime": "2026-12-06T05:00:00+03:00"
+        },
+        "sequenceNumber": 2,
+        "transport": {
+          "modeOfTransport": "VESSEL",
+          "transportCallReference": "87990066",
+          "servicePartners": [
+            {
+              "carrierCode": "HLC",
+              "carrierCodeListProvider": "SMDG",
+              "carrierServiceName": "Example service 01",
+              "carrierServiceCode": "SE3",
+              "carrierImportVoyageNumber": "425X",
+              "carrierExportVoyageNumber": "425X"
+            }
+          ],
+          "universalServiceReference": "CE-00087",
+          "vessel": {
+            "vesselIMONumber": "9801010",
+            "name": "MAJESTIC MAERSK",
+            "flag": "DK",
+            "callSign": "ZZX006",
+            "operatorCarrierCode": "MSK",
+            "operatorCarrierCodeListProvider": "SMDG"
+          }
+        }
+      }
+    ],
+    "receiptTypeAtOrigin": "CY",
+    "deliveryTypeAtDestination": "CY",
+    "cutOffTimes": [
+      {
+        "cutOffDateTimeCode": "FCO",
+        "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "DGC",
+        "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "OBC",
+        "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "RCO",
+        "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "TCO",
+        "cutOffDateTime": "2026-11-20T14:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "VCO",
+        "cutOffDateTime": "2026-11-20T02:00:00+07:00"
+      },
+      {
+        "cutOffDateTimeCode": "DCO",
+        "cutOffDateTime": "2026-11-18T15:00:00+07:00"
+      }
+    ],
+    "solutionNumber": 2,
+    "transitTime": 15
+  }
+]

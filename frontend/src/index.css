@@ -1,0 +1,792 @@
+@import "tailwindcss";
+
+/*
+ * GFL design tokens — single source of truth for colour and type.
+ * Palette for the Community Edition:
+ *   brand   = orange (primary actions and active indicators)
+ *   primary = accessible GFL orange actions, selection, links and focus
+ *   ink     = deep navy for the navigation shell and dark surfaces
+ * Components use these names (bg-primary-600, text-brand-600, bg-ink-900 …)
+ * instead of raw hex values, so the whole system can be re-themed here.
+ */
+@theme {
+  --font-sans:
+    "Be Vietnam Pro", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-brand-50: #fff6ef;
+  --color-brand-100: #ffe9d7;
+  --color-brand-200: #fdd0ad;
+  --color-brand-300: #f9ae79;
+  --color-brand-400: #f28c4a;
+  --color-brand-500: #e8732c;
+  --color-brand-600: #d05f1d;
+  --color-brand-700: #ac4916;
+  --color-brand-800: #8a3b17;
+  --color-brand-900: #703216;
+
+  --color-primary-50: var(--color-brand-50);
+  --color-primary-100: var(--color-brand-100);
+  --color-primary-200: var(--color-brand-200);
+  --color-primary-300: var(--color-brand-300);
+  --color-primary-400: var(--color-brand-400);
+  --color-primary-500: var(--color-brand-500);
+  --color-primary-600: var(--color-brand-700);
+  --color-primary-700: var(--color-brand-800);
+  --color-primary-800: var(--color-brand-800);
+  --color-primary-900: var(--color-brand-900);
+  --color-primary-950: #43200f;
+  --color-ai-50: #f0fdfa;
+  --color-ai-600: #0f766e;
+  --color-ai-700: #115e59;
+
+  --color-ink-700: #1f2a44;
+  --color-ink-800: #141c33;
+  --color-ink-900: #0b1226;
+  --color-ink-950: #070b19;
+
+  --color-canvas: #f5f6f8;
+
+  /* Semantic surface/status tokens shared by the layout primitives and badges. */
+  --color-line: #e2e8f0;
+  --color-surface-muted: #f8fafc;
+  --color-ok-50: #ecfdf5;
+  --color-ok-700: #047857;
+  --color-warn-50: #fffbeb;
+  --color-warn-700: #b45309;
+  --color-danger-50: #fef2f2;
+  --color-danger-700: #b91c1c;
+  --color-info-50: #eff6ff;
+  --color-info-700: #1d4ed8;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::selection {
+    background: var(--color-primary-600);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary-500);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* Restrained teal treatment for contextual AI accents. */
+  .gfl-ai-gradient {
+    background-image: linear-gradient(
+      135deg,
+      var(--color-ai-600),
+      var(--color-ai-700)
+    );
+  }
+  .gfl-ai-text {
+    background-image: linear-gradient(
+      90deg,
+      var(--color-ai-600),
+      var(--color-ai-700)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  /* Shared navy navigation surface. */
+  .gfl-shell {
+    background: var(--color-ink-900);
+  }
+}
+
+/* Custom subtle scrollbars for enterprise density */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Shared workspace language; container width adapts when Copilot docks. */
+@layer components {
+  .gfl-workspace {
+    width: 100%;
+    max-width: 1920px;
+    margin-inline: auto;
+    padding: clamp(16px, 2.5vw, 32px);
+    padding-bottom: 80px;
+    min-width: 0;
+  }
+  .gfl-workspace > * + * {
+    margin-top: 16px;
+  }
+  /* A docked Copilot (lg+) already has its own border: keep the shared gutter to 12px. */
+  @media (min-width: 1024px) {
+    [data-copilot-docked] .gfl-workspace {
+      padding-right: 12px;
+    }
+  }
+  .gfl-page-header {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .gfl-page-header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+  .gfl-page-header p {
+    color: #64748b;
+    font-size: 0.875rem;
+    margin-top: 4px;
+    max-width: 65ch;
+  }
+  .gfl-card {
+    border: 1px solid #e2e8f0;
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    min-width: 0;
+  }
+  /* Dense workspaces: compact header, segmented views, small cards and buttons. */
+  .gfl-page-header-compact h1 {
+    font-size: 1.25rem;
+  }
+  .gfl-page-header-compact p {
+    font-size: 0.8125rem;
+    margin-top: 2px;
+  }
+  .gfl-card.gfl-card-compact {
+    padding: 10px 14px;
+    border-radius: 10px;
+  }
+  /*
+   * One button system (see Button in ui.tsx). Five meanings, each visibly different:
+   * primary = the one main action, secondary = everything else (default), ai = ask GFL AI,
+   * danger = delete, ghost = low-key text action. "plain" opts out for hand-styled controls.
+   */
+  .gfl-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 8px 14px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.2;
+    transition:
+      background-color 0.15s,
+      border-color 0.15s,
+      box-shadow 0.15s,
+      transform 0.05s;
+    cursor: pointer;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .gfl-button:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+  .gfl-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  .gfl-button[aria-pressed="true"],
+  .gfl-record[aria-current="true"] {
+    border-color: var(--color-brand-400);
+    background: var(--color-brand-50);
+    color: var(--color-brand-800);
+  }
+  .gfl-button-primary {
+    background: var(--color-primary-600);
+    color: white;
+    box-shadow: 0 1px 2px rgb(15 23 42 / 0.18);
+  }
+  .gfl-button-primary:hover:not(:disabled) {
+    background: var(--color-brand-800, #8f3a11);
+    box-shadow: 0 2px 6px rgb(172 73 22 / 0.35);
+  }
+  .gfl-button-secondary {
+    background: white;
+    color: #1e293b;
+    border-color: #94a3b8;
+  }
+  .gfl-button-secondary:hover:not(:disabled) {
+    background: #f1f5f9;
+    border-color: #64748b;
+  }
+  .gfl-button-ai {
+    color: #5b21b6;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(#fffaf5, #fdf6ff) padding-box,
+      linear-gradient(135deg, #ff9a3c, #ff5f4d 50%, #b45cf0) border-box;
+  }
+  .gfl-button-ai:hover:not(:disabled) {
+    box-shadow: 0 3px 12px rgb(255 95 77 / 0.25);
+  }
+  .gfl-button-danger {
+    background: white;
+    color: #b91c1c;
+    border-color: #fca5a5;
+  }
+  .gfl-button-danger:hover:not(:disabled) {
+    background: #fef2f2;
+    border-color: #ef4444;
+  }
+  .gfl-button-ghost {
+    color: #475569;
+  }
+  .gfl-button-ghost:hover:not(:disabled) {
+    background: #f1f5f9;
+    color: #0f172a;
+  }
+  .gfl-button.gfl-button-sm {
+    min-height: 30px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+  }
+  .gfl-segmented > .gfl-button {
+    min-height: 30px;
+    padding: 4px 12px;
+    border: 1px solid transparent;
+    background: transparent;
+    font-size: 0.8125rem;
+    color: #475569;
+  }
+  .gfl-segmented > .gfl-button[aria-pressed="true"] {
+    background: white;
+    border-color: #e2e8f0;
+    color: var(--color-brand-800);
+    box-shadow: 0 1px 2px rgb(15 23 42 / 0.06);
+  }
+  .gfl-input:not([type="checkbox"]):not([type="radio"]),
+  .gfl-select,
+  .gfl-textarea {
+    min-height: 40px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    padding: 8px 10px;
+    color: #0f172a;
+    font-size: 0.875rem;
+  }
+  .gfl-input:disabled,
+  .gfl-select:disabled,
+  .gfl-textarea:disabled {
+    background: #f8fafc;
+    color: #64748b;
+  }
+  .gfl-textarea {
+    min-height: 96px;
+    resize: vertical;
+  }
+  /* Field / FieldRow (ui.tsx): label, control and hint rows align via subgrid. */
+  .gfl-field-row {
+    display: grid;
+    grid-template-columns: repeat(
+      auto-fill,
+      minmax(min(100%, var(--gfl-field-min, 12rem)), 1fr)
+    );
+    column-gap: 12px;
+    margin-bottom: -12px;
+    min-width: 0;
+  }
+  .gfl-field {
+    display: grid;
+    align-content: start;
+    row-gap: 4px;
+    min-width: 0;
+  }
+  .gfl-field-row > .gfl-field {
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    padding-bottom: 12px;
+  }
+  .gfl-field-label {
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.3;
+    color: #475569;
+  }
+  .gfl-field-help {
+    display: inline-flex;
+    color: #94a3b8;
+    cursor: help;
+  }
+  .gfl-field-control {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+  /* A taller neighbour (textarea) must not push a control below its label. */
+  .gfl-field-row > .gfl-field > .gfl-field-control {
+    align-items: flex-start;
+  }
+  .gfl-field-hint {
+    font-size: 0.6875rem;
+    line-height: 1.35;
+    color: #64748b;
+  }
+  .gfl-group-title {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #64748b;
+  }
+  .gfl-subgroup {
+    min-width: 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 4px 12px;
+  }
+  .gfl-subgroup > .gfl-field-row {
+    padding-top: 4px;
+    padding-bottom: 8px;
+  }
+  .gfl-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    font-size: 0.8125rem;
+    color: #334155;
+    cursor: pointer;
+  }
+  .gfl-input[type="radio"] {
+    accent-color: var(--color-primary-600);
+  }
+  .gfl-check input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--color-primary-600);
+  }
+  .gfl-record {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: white;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+  .gfl-record:hover {
+    border-color: var(--color-brand-300);
+  }
+  .gfl-metric {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    font-variant-numeric: tabular-nums;
+  }
+  .gfl-list-detail {
+    display: grid;
+    gap: 20px;
+    align-items: start;
+  }
+  .gfl-list-detail > nav {
+    max-height: 65dvh;
+    overflow: auto;
+    padding: 2px;
+  }
+  /* Shipment Index: sticky search/filter header above a scrolling result list. */
+  .gfl-list-detail > .gfl-index {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    max-height: 78dvh;
+  }
+  .gfl-index-controls {
+    display: grid;
+    gap: 8px;
+  }
+  .gfl-index-list {
+    min-height: 0;
+    overflow: auto;
+    padding: 2px;
+  }
+  .gfl-table-region {
+    max-width: 100%;
+    overflow: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+  }
+  .gfl-table-region table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  .gfl-table-region th {
+    background: #f8fafc;
+    text-align: left;
+    font-weight: 600;
+    color: #475569;
+  }
+  .gfl-table-region td,
+  .gfl-table-region th {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  /* Master-detail by container width (a docked Copilot narrows the container, not the viewport):
+     <720 stacked, 720+ two panes, 1100+ wider list, 1700+ an optional context rail. */
+  @container (min-width:720px) {
+    .gfl-list-detail {
+      grid-template-columns: minmax(240px, 300px) minmax(0, 1fr);
+      gap: 16px;
+    }
+    /* Side by side: search, filters and results stay in view while the detail scrolls. */
+    .gfl-list-detail > .gfl-index,
+    .gfl-list-detail > .gfl-list-pane {
+      position: sticky;
+      top: 8px;
+    }
+    .gfl-list-detail > .gfl-rail {
+      display: none;
+    }
+  }
+  @container (min-width:1100px) {
+    .gfl-list-detail {
+      grid-template-columns: 320px minmax(0, 1fr);
+    }
+  }
+  @container (min-width:1700px) {
+    .gfl-list-detail[data-rail] {
+      grid-template-columns: 340px minmax(0, 1fr) 340px;
+    }
+    .gfl-list-detail[data-rail] > .gfl-rail {
+      display: block;
+      position: sticky;
+      top: 8px;
+      min-width: 0;
+    }
+  }
+  /* Reading width for forms inside a wide detail pane: never overstretch inputs. */
+  .gfl-readable {
+    max-width: 64rem;
+  }
+  .gfl-list-pane {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    max-height: 78dvh;
+  }
+  .gfl-list-pane > .gfl-scroll {
+    min-height: 0;
+    overflow: auto;
+    padding: 2px;
+  }
+  .gfl-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    border-radius: 999px;
+    padding: 1px 8px;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    line-height: 1.5;
+    border: 1px solid var(--color-line);
+    background: var(--color-surface-muted);
+    color: #475569;
+    white-space: nowrap;
+  }
+  .gfl-badge[data-tone="ok"] { background: var(--color-ok-50); color: var(--color-ok-700); border-color: transparent; }
+  .gfl-badge[data-tone="warn"] { background: var(--color-warn-50); color: var(--color-warn-700); border-color: transparent; }
+  .gfl-badge[data-tone="danger"] { background: var(--color-danger-50); color: var(--color-danger-700); border-color: transparent; }
+  .gfl-badge[data-tone="info"] { background: var(--color-info-50); color: var(--color-info-700); border-color: transparent; }
+  @media (max-width: 639px) {
+    .gfl-button {
+      min-height: 40px;
+    }
+    .gfl-list-detail > nav,
+    .gfl-list-pane > .gfl-scroll {
+      max-height: 260px;
+    }
+    .gfl-list-detail > .gfl-index {
+      max-height: 70dvh;
+    }
+    .gfl-index-list {
+      max-height: 320px;
+    }
+    .gfl-segmented > .gfl-button {
+      min-height: 40px;
+    }
+    .gfl-card {
+      padding: 16px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .gfl-record {
+    font-weight: 400;
+  }
+}
+
+/* GFL AI identity: warm orange leading into rose and violet with a glass highlight. */
+.gfl-ai-tile {
+  border-radius: 12px;
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: white;
+  background:
+    radial-gradient(120% 120% at 18% 8%, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 46%),
+    linear-gradient(135deg, #ff9a3c 0%, #ff5f4d 48%, #b45cf0 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -6px 12px rgba(120, 40, 200, 0.28),
+    0 6px 18px rgba(255, 106, 61, 0.42);
+}
+@layer components {
+  .gfl-navigation {
+    display: flex;
+    flex-direction: column;
+    width: 220px;
+    color: var(--color-slate-200);
+    border-right: 1px solid rgb(255 255 255 / 8%);
+  }
+  .gfl-navigation[data-collapsed] {
+    width: 64px;
+  }
+
+  .gfl-drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    justify-content: flex-end;
+    background: rgb(11 18 38 / 42%);
+  }
+  .gfl-drawer {
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 30rem);
+    height: 100%;
+    min-width: 0;
+    background: white;
+    box-shadow: var(--shadow-2xl);
+  }
+  .gfl-drawer-header, .gfl-drawer-footer {
+    flex: none;
+    padding: 0.875rem 1.25rem;
+    background: white;
+  }
+  .gfl-drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .gfl-drawer-footer {
+    border-top: 1px solid var(--color-line);
+    padding-bottom: max(0.875rem, env(safe-area-inset-bottom));
+  }
+  .gfl-drawer-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .gfl-drawer-scroll {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 1.25rem;
+  }
+
+  .gfl-planner-workspace {
+    max-width: 150rem;
+  }
+  .gfl-option-results {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.875rem;
+    align-items: start;
+  }
+  @container (min-width: 100rem) {
+    .gfl-option-results {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+  }
+  @container (min-width: 144rem) {
+    .gfl-option-results {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  .gfl-shipment-option {
+    container: shipment / inline-size;
+    box-shadow: 0 1px 2px rgb(11 18 38 / 5%);
+  }
+  .gfl-shipment-body {
+    display: grid;
+    min-width: 0;
+    gap: 1rem;
+    padding: 0.625rem 1rem 0.875rem;
+  }
+  .gfl-shipment-schedule, .gfl-shipment-price {
+    min-width: 0;
+  }
+  .gfl-shipment-price {
+    display: grid;
+    gap: 0.5rem;
+    border-top: 1px solid var(--color-line);
+    padding-top: 0.75rem;
+  }
+  @container shipment (min-width: 59rem) {
+    .gfl-shipment-body {
+      grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+      gap: 1rem;
+    }
+    .gfl-shipment-schedule {
+      align-self: center;
+    }
+    .gfl-shipment-price {
+      padding: 0 0 0 1rem;
+      border-top: 0;
+      border-left: 1px solid var(--color-line);
+    }
+  }
+  .gfl-route-timeline {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(3.5rem, 0.85fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(0.375rem, 1.6cqi, 1rem);
+    padding: 0.75rem clamp(0.5rem, 1.6cqi, 1rem);
+    border-radius: 0.75rem;
+    background: var(--color-surface-muted);
+  }
+  .gfl-route-node {
+    width: 0.5rem;
+    height: 0.5rem;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: var(--color-ink-700);
+  }
+  .gfl-route-node[data-node="destination"] {
+    background: var(--color-primary-600);
+  }
+  .gfl-route-node[data-node="transfer"] {
+    border: 1.5px solid var(--color-slate-500);
+    background: white;
+  }
+  .gfl-route-line {
+    flex: 1;
+    border-top: 1px dashed var(--color-slate-400);
+  }
+  .gfl-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    border-top: 1px solid var(--color-line);
+    padding: 0.625rem 1rem;
+  }
+
+  .gfl-product-group {
+    container: product-prices / inline-size;
+  }
+  .gfl-product-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+  @container product-prices (min-width: 16.5rem) {
+    .gfl-product-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .gfl-price-tile {
+    position: relative;
+    min-width: 0;
+    border: 1px solid var(--color-line);
+    border-radius: 0.75rem;
+    padding: 0.625rem 0.75rem;
+    background: white;
+  }
+  .gfl-price-tile[data-expired="true"] {
+    background: var(--color-surface-muted);
+  }
+  .gfl-price-tile[data-interactive]:hover {
+    border-color: var(--color-primary-400);
+  }
+  .gfl-price-tile[data-interactive][data-selected="true"] {
+    border-color: var(--color-primary-600);
+    background: var(--color-primary-50);
+    box-shadow: inset 0 0 0 1px var(--color-primary-600);
+  }
+  .gfl-price-tile:has(:focus-visible) {
+    outline: 2px solid var(--color-primary-600);
+    outline-offset: 2px;
+  }
+  .gfl-price-indicator {
+    width: 0.875rem;
+    height: 0.875rem;
+    flex: 0 0 auto;
+    border: 1px solid var(--color-slate-500);
+    border-radius: 50%;
+  }
+  .gfl-price-tile[data-selected="true"] .gfl-price-indicator {
+    border: 4px solid var(--color-primary-600);
+    background: white;
+  }
+}

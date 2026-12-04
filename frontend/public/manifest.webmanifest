@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "GFL Intelligence Community Edition",
+  "short_name": "GFL",
+  "lang": "vi",
+  "description": "Thông báo và không gian vận hành GFL.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b1226",
+  "icons": [
+    {
+      "src": "/community-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

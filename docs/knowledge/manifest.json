@@ -1,0 +1,7 @@
+{
+  "documents": [
+    { "id": "community-schedules", "path": "docs/knowledge/schedules.md", "title": "Community schedule examples", "version": "1.0.0", "approved": true },
+    { "id": "community-prices", "path": "docs/knowledge/prices.md", "title": "Community freight pricing examples", "version": "1.0.0", "approved": true },
+    { "id": "community-drafts", "path": "docs/knowledge/drafts.md", "title": "Community example draft workflow", "version": "0.1.0", "approved": false, "demoOnly": true }
+  ]
+}

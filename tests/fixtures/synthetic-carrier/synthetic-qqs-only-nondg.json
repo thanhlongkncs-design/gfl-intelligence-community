@@ -1,0 +1,372 @@
+{
+  "_note": "Synthetic Community Edition fixture.",
+  "carrierPriceRequestReference": "CE-00092",
+  "request": {
+    "placeOfReceipt": {
+      "locode": "VNHPH"
+    },
+    "placeOfDelivery": {
+      "locode": "SAJED"
+    },
+    "requestedEquipment": {
+      "requestedEquipmentSizeType": "45GP",
+      "requestedEquipmentUnits": 1,
+      "isNonOperatingReefer": false,
+      "shippersOwnedContainer": false
+    },
+    "commodity": {
+      "cargoGrossWeight": 28000,
+      "cargoGrossWeightUnit": "KG",
+      "commodityTypeGroup": null,
+      "commodityTypeGroupNumber": null,
+      "isHazardous": false,
+      "imoClass": null,
+      "unNumber": null
+    },
+    "receiptTypeAtOrigin": "CY",
+    "deliveryTypeAtDestination": "CY",
+    "earliestDepartureDate": "2026-11-21",
+    "productIdentifiers": [
+      "QUICK_QUOTES_SPOT"
+    ],
+    "customerIdentifier": "contact-18@example.test",
+    "portOfLoading": null,
+    "portOfDischarge": null,
+    "exportMot": null,
+    "importMot": null,
+    "latestArrivalDate": null
+  },
+  "offers": [
+    {
+      "carrierOfferRequestReference": "CE-00089",
+      "productIdentifier": "QUICK_QUOTES_SPOT",
+      "placeOfReceipt": "VNHPH",
+      "placeOfReceiptDate": "2026-11-21T11:00:00Z",
+      "placeOfDelivery": "SAJED",
+      "placeOfDeliveryDateTime": "2026-11-29T02:00:00Z",
+      "portOfLoading": "VNHPH",
+      "portOfLoadingDateTime": "2026-11-21T11:00:00Z",
+      "portOfDischarge": "SAJED",
+      "portOfDischargeDateTime": "2026-11-29T02:00:00Z",
+      "receiptTypeAtOrigin": "CY",
+      "deliveryTypeAtDestination": "CY",
+      "transitTime": 8,
+      "offerValidTo": "2026-11-11T17:34:48.554223688Z",
+      "termsAndConditions": [
+        "Synthetic example terms for testing only."
+      ],
+      "legs": [
+        {
+          "departureLocation": {
+            "locationName": "HAIPHONG",
+            "address": null,
+            "unLocationCode": "VNHPH",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "departureDateTime": "2026-11-21T11:00:00Z",
+          "arrivalLocation": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": null,
+            "unLocationCode": "MYTPP",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "arrivalDateTime": "2026-11-25T03:30:00Z",
+          "carrierServiceName": "VS1",
+          "modeOfTransport": "VESSEL",
+          "vesselName": null,
+          "vesselYearBuilt": null,
+          "vesselCallSign": null,
+          "vesselFlag": null,
+          "vesselImoNumber": null,
+          "scheduleVoyageNumber": "426X"
+        },
+        {
+          "departureLocation": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": null,
+            "unLocationCode": "MYTPP",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "departureDateTime": "2026-11-27T23:00:00Z",
+          "arrivalLocation": {
+            "locationName": "JEDDAH",
+            "address": null,
+            "unLocationCode": "SAJED",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "arrivalDateTime": "2026-12-06T02:00:00Z",
+          "carrierServiceName": "SE3",
+          "modeOfTransport": "VESSEL",
+          "vesselName": null,
+          "vesselYearBuilt": null,
+          "vesselCallSign": null,
+          "vesselFlag": null,
+          "vesselImoNumber": null,
+          "scheduleVoyageNumber": "425X"
+        }
+      ],
+      "potentialQuotationValidFrom": null,
+      "potentialQuotationValidTo": null,
+      "potentialQuotationExpiryDate": null,
+      "isOriginLocationExchangedWithTwinCity": false,
+      "isDestinationLocationExchangedWithTwinCity": false,
+      "cutOffDateTime": "2026-11-19T10:00:00Z",
+      "documentationClosureDateTime": "2026-11-18T04:00:00Z",
+      "verifiedGrossMassDateTime": null,
+      "equipments": [
+        {
+          "requestedEquipment": {
+            "requestedEquipmentSizeType": "45GP",
+            "requestedEquipmentUnits": 1,
+            "isNonOperatingReefer": false,
+            "shippersOwnedContainer": false
+          },
+          "rates": [],
+          "dangerousGoods": {
+            "isHazardous": false,
+            "imoClass": null,
+            "unNumber": null
+          },
+          "commodity": null,
+          "cancellationFeeAmount": null,
+          "cancellationFeeCurrency": null,
+          "cancellationFeeUoM": null,
+          "noShowFeeAmount": null,
+          "noShowFeeCurrency": null,
+          "noShowFeeUoM": null,
+          "compensationFeeAmount": null,
+          "compensationFeeCurrency": null,
+          "compensationFeeUoM": null,
+          "valueAddedServices": [],
+          "errorReason": "RESTRICTIONS"
+        }
+      ],
+      "errorReason": "CAN_NOT_BE_OFFERED"
+    },
+    {
+      "carrierOfferRequestReference": "CE-00090",
+      "productIdentifier": "QUICK_QUOTES_SPOT",
+      "placeOfReceipt": "VNHPH",
+      "placeOfReceiptDate": "2026-11-21T11:00:00Z",
+      "placeOfDelivery": "SAJED",
+      "placeOfDeliveryDateTime": "2026-11-29T02:00:00Z",
+      "portOfLoading": "VNHPH",
+      "portOfLoadingDateTime": "2026-11-21T11:00:00Z",
+      "portOfDischarge": "SAJED",
+      "portOfDischargeDateTime": "2026-11-29T02:00:00Z",
+      "receiptTypeAtOrigin": "CY",
+      "deliveryTypeAtDestination": "CY",
+      "transitTime": 8,
+      "offerValidTo": "2026-11-11T17:34:48.554223688Z",
+      "termsAndConditions": [
+        "Synthetic example terms for testing only."
+      ],
+      "legs": [
+        {
+          "departureLocation": {
+            "locationName": "HAIPHONG",
+            "address": null,
+            "unLocationCode": "VNHPH",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "departureDateTime": "2026-11-21T11:00:00Z",
+          "arrivalLocation": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": null,
+            "unLocationCode": "MYTPP",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "arrivalDateTime": "2026-11-25T03:30:00Z",
+          "carrierServiceName": "VS1",
+          "modeOfTransport": "VESSEL",
+          "vesselName": null,
+          "vesselYearBuilt": null,
+          "vesselCallSign": null,
+          "vesselFlag": null,
+          "vesselImoNumber": null,
+          "scheduleVoyageNumber": "426X"
+        },
+        {
+          "departureLocation": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": null,
+            "unLocationCode": "MYTPP",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "departureDateTime": "2026-11-27T19:28:00Z",
+          "arrivalLocation": {
+            "locationName": "JEDDAH",
+            "address": null,
+            "unLocationCode": "SAJED",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "arrivalDateTime": "2026-12-13T02:00:00Z",
+          "carrierServiceName": "SE4",
+          "modeOfTransport": "VESSEL",
+          "vesselName": null,
+          "vesselYearBuilt": null,
+          "vesselCallSign": null,
+          "vesselFlag": null,
+          "vesselImoNumber": null,
+          "scheduleVoyageNumber": "420X"
+        }
+      ],
+      "potentialQuotationValidFrom": null,
+      "potentialQuotationValidTo": null,
+      "potentialQuotationExpiryDate": null,
+      "isOriginLocationExchangedWithTwinCity": false,
+      "isDestinationLocationExchangedWithTwinCity": false,
+      "cutOffDateTime": "2026-11-19T10:00:00Z",
+      "documentationClosureDateTime": "2026-11-18T04:00:00Z",
+      "verifiedGrossMassDateTime": null,
+      "equipments": [
+        {
+          "requestedEquipment": {
+            "requestedEquipmentSizeType": "45GP",
+            "requestedEquipmentUnits": 1,
+            "isNonOperatingReefer": false,
+            "shippersOwnedContainer": false
+          },
+          "rates": [],
+          "dangerousGoods": {
+            "isHazardous": false,
+            "imoClass": null,
+            "unNumber": null
+          },
+          "commodity": null,
+          "cancellationFeeAmount": null,
+          "cancellationFeeCurrency": null,
+          "cancellationFeeUoM": null,
+          "noShowFeeAmount": null,
+          "noShowFeeCurrency": null,
+          "noShowFeeUoM": null,
+          "compensationFeeAmount": null,
+          "compensationFeeCurrency": null,
+          "compensationFeeUoM": null,
+          "valueAddedServices": [],
+          "errorReason": "CAPACITY"
+        }
+      ],
+      "errorReason": "CAN_NOT_BE_OFFERED"
+    },
+    {
+      "carrierOfferRequestReference": "CE-00091",
+      "productIdentifier": "QUICK_QUOTES_SPOT",
+      "placeOfReceipt": "VNHPH",
+      "placeOfReceiptDate": "2026-12-03T17:30:00Z",
+      "placeOfDelivery": "SAJED",
+      "placeOfDeliveryDateTime": "2026-11-29T02:00:00Z",
+      "portOfLoading": "VNHPH",
+      "portOfLoadingDateTime": "2026-12-03T17:30:00Z",
+      "portOfDischarge": "SAJED",
+      "portOfDischargeDateTime": "2026-11-29T02:00:00Z",
+      "receiptTypeAtOrigin": "CY",
+      "deliveryTypeAtDestination": "CY",
+      "transitTime": 8,
+      "offerValidTo": "2026-11-11T17:34:48.554223688Z",
+      "termsAndConditions": [
+        "Synthetic example terms for testing only."
+      ],
+      "legs": [
+        {
+          "departureLocation": {
+            "locationName": "HAIPHONG",
+            "address": null,
+            "unLocationCode": "VNHPH",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "departureDateTime": "2026-12-03T17:30:00Z",
+          "arrivalLocation": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": null,
+            "unLocationCode": "MYTPP",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "arrivalDateTime": "2026-12-07T07:00:00Z",
+          "carrierServiceName": "VS1",
+          "modeOfTransport": "VESSEL",
+          "vesselName": null,
+          "vesselYearBuilt": null,
+          "vesselCallSign": null,
+          "vesselFlag": null,
+          "vesselImoNumber": null,
+          "scheduleVoyageNumber": "429X"
+        },
+        {
+          "departureLocation": {
+            "locationName": "TANJUNG PELEPAS",
+            "address": null,
+            "unLocationCode": "MYTPP",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "departureDateTime": "2026-12-10T19:00:00Z",
+          "arrivalLocation": {
+            "locationName": "JEDDAH",
+            "address": null,
+            "unLocationCode": "SAJED",
+            "facilityCode": null,
+            "facilityCodeListProvider": null
+          },
+          "arrivalDateTime": "2026-12-25T02:00:00Z",
+          "carrierServiceName": "SE4",
+          "modeOfTransport": "VESSEL",
+          "vesselName": null,
+          "vesselYearBuilt": null,
+          "vesselCallSign": null,
+          "vesselFlag": null,
+          "vesselImoNumber": null,
+          "scheduleVoyageNumber": "427X"
+        }
+      ],
+      "potentialQuotationValidFrom": null,
+      "potentialQuotationValidTo": null,
+      "potentialQuotationExpiryDate": null,
+      "isOriginLocationExchangedWithTwinCity": false,
+      "isDestinationLocationExchangedWithTwinCity": false,
+      "cutOffDateTime": "2026-11-19T10:00:00Z",
+      "documentationClosureDateTime": "2026-11-18T04:00:00Z",
+      "verifiedGrossMassDateTime": null,
+      "equipments": [
+        {
+          "requestedEquipment": {
+            "requestedEquipmentSizeType": "45GP",
+            "requestedEquipmentUnits": 1,
+            "isNonOperatingReefer": false,
+            "shippersOwnedContainer": false
+          },
+          "rates": [],
+          "dangerousGoods": {
+            "isHazardous": false,
+            "imoClass": null,
+            "unNumber": null
+          },
+          "commodity": null,
+          "cancellationFeeAmount": null,
+          "cancellationFeeCurrency": null,
+          "cancellationFeeUoM": null,
+          "noShowFeeAmount": null,
+          "noShowFeeCurrency": null,
+          "noShowFeeUoM": null,
+          "compensationFeeAmount": null,
+          "compensationFeeCurrency": null,
+          "compensationFeeUoM": null,
+          "valueAddedServices": [],
+          "errorReason": "CAPACITY"
+        }
+      ],
+      "errorReason": "CAN_NOT_BE_OFFERED"
+    }
+  ],
+  "overarchingErrorReason": "CAN_NOT_BE_OFFERED"
+}

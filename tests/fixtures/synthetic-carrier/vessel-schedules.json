@@ -1,0 +1,2830 @@
+[
+  {
+    "carrierServiceName": "Example service 10",
+    "carrierServiceCode": "VS1",
+    "vesselSchedules": [
+      {
+        "isDummyVessel": false,
+        "vessel": {
+          "vesselIMONumber": "9801006",
+          "name": "EXAMPLE VOYAGER AQ",
+          "flag": "LR",
+          "callSign": "ZZX004",
+          "operatorCarrierCode": "MSK",
+          "operatorCarrierCodeListProvider": "SMDG"
+        },
+        "transportCalls": [
+          {
+            "transportCallReference": "87990055",
+            "carrierImportVoyageNumber": "429X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-30T20:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-30T20:00:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "429X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-27T17:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-27T17:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-16T12:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "VUNG TAU",
+              "address": {
+                "street": "Example quay 10",
+                "city": "BA RIA VUNG TAU,VIET NAM",
+                "countryCode": "VN",
+                "postCode": "Example quay 5"
+              },
+              "UNLocationCode": "VNVUT",
+              "facilitySMDGCode": "CMIT"
+            }
+          },
+          {
+            "transportCallReference": "87990056",
+            "carrierImportVoyageNumber": "429X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-02T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-04T00:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-02T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-04T00:30:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "429X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-12-01T08:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-12-01T08:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-25T20:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-12-02T20:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-12-02T20:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-12-02T08:30:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "HAIPHONG",
+              "address": {
+                "street": "Example quay 7",
+                "city": "HAI PHONG",
+                "countryCode": "VN",
+                "postCode": "Example quay 3"
+              },
+              "UNLocationCode": "VNHPH",
+              "facilitySMDGCode": "HHIT"
+            }
+          },
+          {
+            "transportCallReference": "87990061",
+            "carrierImportVoyageNumber": "429X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-08T15:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-09T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-08T15:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-09T17:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "429X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-12-07T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-12-07T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-12-03T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-12-09T02:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-12-09T02:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "TANJUNG PELEPAS",
+              "address": {
+                "street": "Example quay 8",
+                "city": "GELANG PATAH",
+                "countryCode": "MY",
+                "postCode": "Example quay 6"
+              },
+              "UNLocationCode": "MYTPP",
+              "facilitySMDGCode": "PTP"
+            }
+          },
+          {
+            "transportCallReference": "87990062",
+            "carrierImportVoyageNumber": "429X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-10T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-11T12:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-10T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-11T12:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "429X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-12-08T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-12-10T11:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-12-10T11:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-12-08T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-12-05T17:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-12-10T09:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-12-10T17:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-12-10T11:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-12-10T11:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-12-10T09:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-12-10T09:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-12-10T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-12-10T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-12-10T14:00:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "SINGAPORE",
+              "address": {
+                "street": "Example quay 1",
+                "city": "SINGAPORE",
+                "countryCode": "SG",
+                "postCode": "Example quay 2"
+              },
+              "UNLocationCode": "SGSIN",
+              "facilitySMDGCode": "PSAPPT"
+            }
+          }
+        ]
+      }
+    ],
+    "universalServiceReference": "CE-00088"
+  },
+  {
+    "carrierServiceName": "Example service 10",
+    "carrierServiceCode": "VS1",
+    "vesselSchedules": [
+      {
+        "isDummyVessel": false,
+        "vessel": {
+          "vesselIMONumber": "9801006",
+          "name": "EXAMPLE VOYAGER AQ",
+          "flag": "LR",
+          "callSign": "ZZX004",
+          "operatorCarrierCode": "MSK",
+          "operatorCarrierCodeListProvider": "SMDG"
+        },
+        "transportCalls": [
+          {
+            "transportCallReference": "87990061",
+            "carrierImportVoyageNumber": "430X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-08T15:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-09T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-08T15:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-09T17:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "430X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-12-07T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-12-07T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-12-03T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-12-09T02:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-12-09T02:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-12-08T07:00:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "TANJUNG PELEPAS",
+              "address": {
+                "street": "Example quay 8",
+                "city": "GELANG PATAH",
+                "countryCode": "MY",
+                "postCode": "Example quay 6"
+              },
+              "UNLocationCode": "MYTPP",
+              "facilitySMDGCode": "PTP"
+            }
+          },
+          {
+            "transportCallReference": "87990062",
+            "carrierImportVoyageNumber": "430X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-10T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-11T12:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-10T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-11T12:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "430X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-12-08T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-12-10T11:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-12-10T11:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-12-08T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-12-05T17:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-12-10T09:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-12-10T17:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-12-10T11:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-12-10T11:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-12-10T09:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-12-10T09:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-12-10T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-12-10T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-12-10T14:00:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "SINGAPORE",
+              "address": {
+                "street": "Example quay 1",
+                "city": "SINGAPORE",
+                "countryCode": "SG",
+                "postCode": "Example quay 2"
+              },
+              "UNLocationCode": "SGSIN",
+              "facilitySMDGCode": "PSAPPT"
+            }
+          },
+          {
+            "transportCallReference": "87990063",
+            "carrierImportVoyageNumber": "430X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-14T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-14T20:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-14T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-14T20:00:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "430X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-12-11T17:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-12-13T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-12-13T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-12-11T17:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-30T12:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-12-14T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-12-13T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-12-13T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-12-13T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-12-13T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-12-13T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-12-14T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-12-14T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-12-13T06:00:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "VUNG TAU",
+              "address": {
+                "street": "Example quay 10",
+                "city": "BA RIA VUNG TAU,VIET NAM",
+                "countryCode": "VN",
+                "postCode": "Example quay 5"
+              },
+              "UNLocationCode": "VNVUT",
+              "facilitySMDGCode": "CMIT"
+            }
+          },
+          {
+            "transportCallReference": "87990064",
+            "carrierImportVoyageNumber": "430X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-16T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-18T00:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-16T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-18T00:30:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "430X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-12-11T17:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-12-16T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-12-16T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-12-11T17:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-12-09T20:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-12-16T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-12-16T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-12-16T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-12-16T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-12-16T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-12-16T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-12-16T20:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-12-16T20:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-12-16T08:30:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "HAIPHONG",
+              "address": {
+                "street": "Example quay 7",
+                "city": "HAI PHONG",
+                "countryCode": "VN",
+                "postCode": "Example quay 3"
+              },
+              "UNLocationCode": "VNHPH",
+              "facilitySMDGCode": "HHIT"
+            }
+          }
+        ]
+      }
+    ],
+    "universalServiceReference": "CE-00088"
+  },
+  {
+    "carrierServiceName": "Example service 10",
+    "carrierServiceCode": "VS1",
+    "vesselSchedules": [
+      {
+        "isDummyVessel": false,
+        "vessel": {
+          "vesselIMONumber": "9801006",
+          "name": "EXAMPLE VOYAGER AQ",
+          "flag": "LR",
+          "callSign": "ZZX004",
+          "operatorCarrierCode": "MSK",
+          "operatorCarrierCodeListProvider": "SMDG"
+        },
+        "transportCalls": [
+          {
+            "transportCallReference": "87990051",
+            "carrierImportVoyageNumber": "421X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-11-06T18:08:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-11-07T08:05:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-02T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-02T20:00:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "421X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-04T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-04T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-10-24T00:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-06T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-06T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-06T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "VUNG TAU",
+              "address": {
+                "street": "Example quay 10",
+                "city": "BA RIA VUNG TAU,VIET NAM",
+                "countryCode": "VN",
+                "postCode": "Example quay 5"
+              },
+              "UNLocationCode": "VNVUT",
+              "facilitySMDGCode": "CMIT"
+            }
+          },
+          {
+            "transportCallReference": "87990050",
+            "carrierImportVoyageNumber": "421X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-11-09T07:10:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-11-10T12:37:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-04T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-06T00:30:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "421X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-06T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-09T01:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-09T01:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-06T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-02T07:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-09T01:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-09T01:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-09T01:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-09T01:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-09T01:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-09T01:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-09T07:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-09T07:10:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-08T19:10:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "HAIPHONG",
+              "address": {
+                "street": "Example quay 7",
+                "city": "HAI PHONG",
+                "countryCode": "VN",
+                "postCode": "Example quay 3"
+              },
+              "UNLocationCode": "VNHPH",
+              "facilitySMDGCode": "HHIT"
+            }
+          },
+          {
+            "transportCallReference": "87990057",
+            "carrierImportVoyageNumber": "421X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-14T13:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-15T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-10T15:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-11T17:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "421X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-13T13:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-13T13:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-09T13:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-15T02:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-15T02:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "TANJUNG PELEPAS",
+              "address": {
+                "street": "Example quay 8",
+                "city": "GELANG PATAH",
+                "countryCode": "MY",
+                "postCode": "Example quay 6"
+              },
+              "UNLocationCode": "MYTPP",
+              "facilitySMDGCode": "PTP"
+            }
+          },
+          {
+            "transportCallReference": "87990058",
+            "carrierImportVoyageNumber": "421X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-15T18:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-16T13:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-12T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-13T12:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "421X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-13T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-15T12:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-15T12:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-13T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-10T18:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-15T10:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-15T18:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-15T12:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-15T12:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-15T10:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-15T10:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-15T16:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-15T16:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-15T15:00:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "SINGAPORE",
+              "address": {
+                "street": "Example quay 1",
+                "city": "SINGAPORE",
+                "countryCode": "SG",
+                "postCode": "Example quay 2"
+              },
+              "UNLocationCode": "SGSIN",
+              "facilitySMDGCode": "PSAPPT"
+            }
+          }
+        ]
+      }
+    ],
+    "universalServiceReference": "CE-00088"
+  },
+  {
+    "carrierServiceName": "Example service 10",
+    "carrierServiceCode": "VS1",
+    "vesselSchedules": [
+      {
+        "isDummyVessel": false,
+        "vessel": {
+          "vesselIMONumber": "9801006",
+          "name": "EXAMPLE VOYAGER AQ",
+          "flag": "LR",
+          "callSign": "ZZX004",
+          "operatorCarrierCode": "MSK",
+          "operatorCarrierCodeListProvider": "SMDG"
+        },
+        "transportCalls": [
+          {
+            "transportCallReference": "87990059",
+            "carrierImportVoyageNumber": "426X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-18T01:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-18T15:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-16T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-16T20:00:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "426X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-16T12:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-16T12:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-04T07:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-18T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-18T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-18T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "VUNG TAU",
+              "address": {
+                "street": "Example quay 10",
+                "city": "BA RIA VUNG TAU,VIET NAM",
+                "countryCode": "VN",
+                "postCode": "Example quay 5"
+              },
+              "UNLocationCode": "VNVUT",
+              "facilitySMDGCode": "CMIT"
+            }
+          },
+          {
+            "transportCallReference": "87990060",
+            "carrierImportVoyageNumber": "426X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-20T14:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-21T18:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-18T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-20T00:30:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "426X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-18T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-18T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-13T14:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-20T14:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-20T14:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-20T02:00:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "HAIPHONG",
+              "address": {
+                "street": "Example quay 7",
+                "city": "HAI PHONG",
+                "countryCode": "VN",
+                "postCode": "Example quay 3"
+              },
+              "UNLocationCode": "VNHPH",
+              "facilitySMDGCode": "HHIT"
+            }
+          },
+          {
+            "transportCallReference": "87990053",
+            "carrierImportVoyageNumber": "426X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-25T11:30:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-26T13:30:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-24T15:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-25T17:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "426X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-24T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-24T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-20T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-25T22:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-25T22:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "TANJUNG PELEPAS",
+              "address": {
+                "street": "Example quay 8",
+                "city": "GELANG PATAH",
+                "countryCode": "MY",
+                "postCode": "Example quay 6"
+              },
+              "UNLocationCode": "MYTPP",
+              "facilitySMDGCode": "PTP"
+            }
+          },
+          {
+            "transportCallReference": "87990054",
+            "carrierImportVoyageNumber": "426X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-26T17:30:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-27T12:30:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-26T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-27T12:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "426X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-24T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-26T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-26T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-24T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-21T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-26T09:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-26T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-26T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-26T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-26T09:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-26T09:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-26T15:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-26T15:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-26T14:30:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "SINGAPORE",
+              "address": {
+                "street": "Example quay 1",
+                "city": "SINGAPORE",
+                "countryCode": "SG",
+                "postCode": "Example quay 2"
+              },
+              "UNLocationCode": "SGSIN",
+              "facilitySMDGCode": "PSAPPT"
+            }
+          }
+        ]
+      }
+    ],
+    "universalServiceReference": "CE-00088"
+  },
+  {
+    "carrierServiceName": "Example service 10",
+    "carrierServiceCode": "VS1",
+    "vesselSchedules": [
+      {
+        "isDummyVessel": false,
+        "vessel": {
+          "vesselIMONumber": "9801006",
+          "name": "EXAMPLE VOYAGER AQ",
+          "flag": "LR",
+          "callSign": "ZZX004",
+          "operatorCarrierCode": "MSK",
+          "operatorCarrierCodeListProvider": "SMDG"
+        },
+        "transportCalls": [
+          {
+            "transportCallReference": "87990053",
+            "carrierImportVoyageNumber": "428X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-25T11:30:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-26T13:30:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-24T15:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-25T17:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "428X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-24T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-24T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-20T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-25T22:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-25T22:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-25T03:30:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "TANJUNG PELEPAS",
+              "address": {
+                "street": "Example quay 8",
+                "city": "GELANG PATAH",
+                "countryCode": "MY",
+                "postCode": "Example quay 6"
+              },
+              "UNLocationCode": "MYTPP",
+              "facilitySMDGCode": "PTP"
+            }
+          },
+          {
+            "transportCallReference": "87990054",
+            "carrierImportVoyageNumber": "428X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-26T17:30:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-27T12:30:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-26T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-27T12:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "428X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-24T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-26T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-26T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-24T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-21T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-26T09:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-26T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-26T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-26T11:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-26T09:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-26T09:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-26T15:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-26T15:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-26T14:30:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "SINGAPORE",
+              "address": {
+                "street": "Example quay 1",
+                "city": "SINGAPORE",
+                "countryCode": "SG",
+                "postCode": "Example quay 2"
+              },
+              "UNLocationCode": "SGSIN",
+              "facilitySMDGCode": "PSAPPT"
+            }
+          },
+          {
+            "transportCallReference": "87990055",
+            "carrierImportVoyageNumber": "428X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-30T20:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-30T20:00:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "428X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-27T17:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-27T17:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-16T12:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-30T06:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-29T06:00:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "VUNG TAU",
+              "address": {
+                "street": "Example quay 10",
+                "city": "BA RIA VUNG TAU,VIET NAM",
+                "countryCode": "VN",
+                "postCode": "Example quay 5"
+              },
+              "UNLocationCode": "VNVUT",
+              "facilitySMDGCode": "CMIT"
+            }
+          },
+          {
+            "transportCallReference": "87990056",
+            "carrierImportVoyageNumber": "428X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-02T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-12-04T00:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-02T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-12-04T00:30:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "428X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-12-01T08:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-12-01T08:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-25T20:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-12-02T14:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-12-02T20:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-12-02T20:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-12-02T08:30:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "HAIPHONG",
+              "address": {
+                "street": "Example quay 7",
+                "city": "HAI PHONG",
+                "countryCode": "VN",
+                "postCode": "Example quay 3"
+              },
+              "UNLocationCode": "VNHPH",
+              "facilitySMDGCode": "HHIT"
+            }
+          }
+        ]
+      }
+    ],
+    "universalServiceReference": "CE-00088"
+  },
+  {
+    "carrierServiceName": "Example service 10",
+    "carrierServiceCode": "VS1",
+    "vesselSchedules": [
+      {
+        "isDummyVessel": false,
+        "vessel": {
+          "vesselIMONumber": "9801006",
+          "name": "EXAMPLE VOYAGER AQ",
+          "flag": "LR",
+          "callSign": "ZZX004",
+          "operatorCarrierCode": "MSK",
+          "operatorCarrierCodeListProvider": "SMDG"
+        },
+        "transportCalls": [
+          {
+            "transportCallReference": "87990057",
+            "carrierImportVoyageNumber": "423X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-14T13:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-15T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-10T15:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-11T17:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "423X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-13T13:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-13T13:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-09T13:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-15T02:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-15T02:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-14T05:00:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "TANJUNG PELEPAS",
+              "address": {
+                "street": "Example quay 8",
+                "city": "GELANG PATAH",
+                "countryCode": "MY",
+                "postCode": "Example quay 6"
+              },
+              "UNLocationCode": "MYTPP",
+              "facilitySMDGCode": "PTP"
+            }
+          },
+          {
+            "transportCallReference": "87990058",
+            "carrierImportVoyageNumber": "423X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-15T18:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-16T13:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-12T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-13T12:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "423X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-13T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-15T12:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-15T12:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-13T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-10T18:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-15T10:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-15T18:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-15T12:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-15T12:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-15T10:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-15T10:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-15T16:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-15T16:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-15T15:00:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "SINGAPORE",
+              "address": {
+                "street": "Example quay 1",
+                "city": "SINGAPORE",
+                "countryCode": "SG",
+                "postCode": "Example quay 2"
+              },
+              "UNLocationCode": "SGSIN",
+              "facilitySMDGCode": "PSAPPT"
+            }
+          },
+          {
+            "transportCallReference": "87990059",
+            "carrierImportVoyageNumber": "423X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-18T01:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-18T15:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-16T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-16T20:00:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "423X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-16T12:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-16T12:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-04T07:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-18T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-18T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-18T01:30:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-17T01:30:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "VUNG TAU",
+              "address": {
+                "street": "Example quay 10",
+                "city": "BA RIA VUNG TAU,VIET NAM",
+                "countryCode": "VN",
+                "postCode": "Example quay 5"
+              },
+              "UNLocationCode": "VNVUT",
+              "facilitySMDGCode": "CMIT"
+            }
+          },
+          {
+            "transportCallReference": "87990060",
+            "carrierImportVoyageNumber": "423X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-20T14:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-21T18:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-18T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-20T00:30:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "423X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-18T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-18T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-13T14:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-20T08:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-20T14:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-20T14:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-20T02:00:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "HAIPHONG",
+              "address": {
+                "street": "Example quay 7",
+                "city": "HAI PHONG",
+                "countryCode": "VN",
+                "postCode": "Example quay 3"
+              },
+              "UNLocationCode": "VNHPH",
+              "facilitySMDGCode": "HHIT"
+            }
+          }
+        ]
+      }
+    ],
+    "universalServiceReference": "CE-00088"
+  },
+  {
+    "carrierServiceName": "Example service 10",
+    "carrierServiceCode": "VS1",
+    "vesselSchedules": [
+      {
+        "isDummyVessel": false,
+        "vessel": {
+          "vesselIMONumber": "9801006",
+          "name": "EXAMPLE VOYAGER AQ",
+          "flag": "LR",
+          "callSign": "ZZX004",
+          "operatorCarrierCode": "MSK",
+          "operatorCarrierCodeListProvider": "SMDG"
+        },
+        "transportCalls": [
+          {
+            "transportCallReference": "87990048",
+            "carrierImportVoyageNumber": "418X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-10-31T01:44:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-11-01T06:33:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-10-27T15:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-10-28T17:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "418X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-10-29T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-10-30T17:44:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-10-30T17:44:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-10-29T17:30:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-10-26T01:44:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-10-30T17:44:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-10-30T17:44:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-10-30T17:44:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-10-30T17:44:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-10-30T17:44:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-10-30T17:44:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-10-31T15:33:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-10-31T15:33:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-10-30T17:44:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "TANJUNG PELEPAS",
+              "address": {
+                "street": "Example quay 8",
+                "city": "GELANG PATAH",
+                "countryCode": "MY",
+                "postCode": "Example quay 6"
+              },
+              "UNLocationCode": "MYTPP",
+              "facilitySMDGCode": "PTP"
+            }
+          },
+          {
+            "transportCallReference": "87990049",
+            "carrierImportVoyageNumber": "418X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-11-03T05:20:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-11-03T17:42:00+08:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-10-29T17:00:00+08:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-10-30T12:00:00+08:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "418X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-10-30T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-02T23:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-02T23:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-10-30T15:00:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-10-29T05:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-02T21:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-03T05:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-02T23:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-02T23:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-02T21:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-02T21:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-03T03:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-03T03:20:00+08:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-03T02:20:00+08:00"
+              }
+            ],
+            "location": {
+              "locationName": "SINGAPORE",
+              "address": {
+                "street": "Example quay 1",
+                "city": "SINGAPORE",
+                "countryCode": "SG",
+                "postCode": "Example quay 2"
+              },
+              "UNLocationCode": "SGSIN",
+              "facilitySMDGCode": "PSAPPT"
+            }
+          },
+          {
+            "transportCallReference": "87990051",
+            "carrierImportVoyageNumber": "418X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-11-06T18:08:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "ACT",
+                "eventDateTime": "2026-11-07T08:05:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-02T06:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-02T20:00:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "418X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-04T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-04T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-10-24T00:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-06T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-06T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-06T18:08:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-05T18:08:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "VUNG TAU",
+              "address": {
+                "street": "Example quay 10",
+                "city": "BA RIA VUNG TAU,VIET NAM",
+                "countryCode": "VN",
+                "postCode": "Example quay 5"
+              },
+              "UNLocationCode": "VNVUT",
+              "facilitySMDGCode": "CMIT"
+            }
+          },
+          {
+            "transportCallReference": "87990050",
+            "carrierImportVoyageNumber": "418X",
+            "timestamps": [
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-09T07:29:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "EST",
+                "eventDateTime": "2026-11-10T15:00:00+07:00"
+              },
+              {
+                "eventTypeCode": "ARRI",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-04T20:30:00+07:00"
+              },
+              {
+                "eventTypeCode": "DEPA",
+                "eventClassifierCode": "PLN",
+                "eventDateTime": "2026-11-06T00:30:00+07:00"
+              }
+            ],
+            "carrierExportVoyageNumber": "418X",
+            "cutOffTimes": [
+              {
+                "cutOffDateTimeCode": "DCO",
+                "cutOffDateTime": "2026-11-06T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGC",
+                "cutOffDateTime": "2026-11-09T01:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DGD",
+                "cutOffDateTime": "2026-11-09T01:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "DOC",
+                "cutOffDateTime": "2026-11-06T15:00:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "EFC",
+                "cutOffDateTime": "2026-11-02T07:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "FCO",
+                "cutOffDateTime": "2026-11-09T01:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "LCO",
+                "cutOffDateTime": "2026-11-09T01:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OBC",
+                "cutOffDateTime": "2026-11-09T01:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "OOG",
+                "cutOffDateTime": "2026-11-09T01:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "RCO",
+                "cutOffDateTime": "2026-11-09T01:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "REF",
+                "cutOffDateTime": "2026-11-09T01:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "SHI",
+                "cutOffDateTime": "2026-11-09T07:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "TCO",
+                "cutOffDateTime": "2026-11-09T07:29:00+07:00"
+              },
+              {
+                "cutOffDateTimeCode": "VCO",
+                "cutOffDateTime": "2026-11-08T19:29:00+07:00"
+              }
+            ],
+            "location": {
+              "locationName": "HAIPHONG",
+              "address": {
+                "street": "Example quay 7",
+                "city": "HAI PHONG",
+                "countryCode": "VN",
+                "postCode": "Example quay 3"
+              },
+              "UNLocationCode": "VNHPH",
+              "facilitySMDGCode": "HHIT"
+            }
+          }
+        ]
+      }
+    ],
+    "universalServiceReference": "CE-00088"
+  }
+]

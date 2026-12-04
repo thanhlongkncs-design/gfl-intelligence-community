@@ -1,0 +1,15 @@
+{
+  "_note": "Synthetic Community Edition fixture.",
+  "status": 200,
+  "headers": {
+    "expires": "2026-12-11",
+    "x-ratelimit-limit": "name=rate-limit-1,1;name=rate-limit-2,10;name=rate-limit-3,40;",
+    "x-ratelimit-remaining": "name=rate-limit-1,0;name=rate-limit-2,9;name=rate-limit-3,34;"
+  },
+  "body": {
+    "quotationNumber": "QX0000000014",
+    "validFrom": "2026-11-21",
+    "validTo": "2026-12-31",
+    "expiryDate": "2026-12-11"
+  }
+}
