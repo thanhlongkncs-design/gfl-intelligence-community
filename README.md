@@ -55,4 +55,4 @@ The Dockerfile builds the production frontend and includes the same simulation r
 
 Express serves the API and Vite/React frontend. PostgreSQL stores operational state and worker leases. `shared/` contains the planner, normalization and evidence contracts. `backend/carriers/` contains reusable adapter interfaces and protocol mappings. `docs/knowledge/` contains the Community Edition's example retrieval corpus.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution and fixture rules and [THIRD_PARTY.md](THIRD_PARTY.md) for attribution. [LICENSE.proposed](LICENSE.proposed) is a proposed MIT license pending Owner approval. It does not grant distribution rights while it remains a proposal.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution and fixture rules, [SECURITY.md](SECURITY.md) for private security reporting, and [THIRD_PARTY.md](THIRD_PARTY.md) for attribution. [LICENSE.proposed](LICENSE.proposed) is a proposed MIT license pending Owner approval. It does not grant distribution rights while it remains a proposal.
